@@ -3,7 +3,28 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Sun, 29 Nov 2026 23:13:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 17:04:43 +0000</lastBuildDate>
+<item>
+<title>$2,000 · Spectral-Finance/lux · Web3 Wallet Management and Transaction Infrastructure $2,000</title>
+<link>https://github.com/Spectral-Finance/lux/issues/73</link>
+<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/73</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · Elixir</description>
+</item>
+<item>
+<title>$2,000 · Spectral-Finance/lux · Twitter Analytics and Monitoring ($2,000)</title>
+<link>https://github.com/Spectral-Finance/lux/issues/60</link>
+<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/60</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 2 tries · Elixir</description>
+</item>
+<item>
+<title>$50 · Syncleus/Ferma · [BOUNTY $50] Create a Ferma-examples project</title>
+<link>https://github.com/Syncleus/Ferma/issues/37</link>
+<guid isPermaLink="true">https://github.com/Syncleus/Ferma/issues/37</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Java</description>
+</item>
 <item>
 <title>$1,000 · Spectral-Finance/lux · Web3 Authentication and Authorization Framework $1,000</title>
 <link>https://github.com/Spectral-Finance/lux/issues/77</link>
@@ -31,6 +52,20 @@
 <guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/370</guid>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$2,000 · Spectral-Finance/lux · Telegram Message Processing ($2,000)</title>
+<link>https://github.com/Spectral-Finance/lux/issues/63</link>
+<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/63</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 3 tries · Elixir</description>
+</item>
+<item>
+<title>$2,000 · Spectral-Finance/lux · Discord Core Prisms, Lenses and Beams Implementation ($2000)</title>
+<link>https://github.com/Spectral-Finance/lux/issues/57</link>
+<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/57</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 3 tries · Elixir</description>
 </item>
 <item>
 <title>$75 · ubiquity/stake.ubq.fi · Apply the health-check deadline to response decoding</title>
@@ -66,6 +101,13 @@
 <guid isPermaLink="true">https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>superteam · 0 tries · </description>
+</item>
+<item>
+<title>$2,600 · QubesOS/qubes-issues · [Contribution] BusKill</title>
+<link>https://github.com/QubesOS/qubes-issues/issues/10567</link>
+<guid isPermaLink="true">https://github.com/QubesOS/qubes-issues/issues/10567</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · </description>
 </item>
 <item>
 <title>$2,400 · ubiquity/ubiquity-dollar · Add `UUSD` and `UBQ` tokens to popular services</title>
@@ -311,47 +353,5 @@
 <guid isPermaLink="true">https://github.com/gajus/flow-runtime/issues/165</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>issuehunt · 0 tries · JavaScript</description>
-</item>
-<item>
-<title>$150 · ubiquity/uusd.ubq.fi · Preserve token selector holdings and amount labels across inventory refreshes</title>
-<link>https://github.com/ubiquity/uusd.ubq.fi/issues/92</link>
-<guid isPermaLink="true">https://github.com/ubiquity/uusd.ubq.fi/issues/92</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$150 · ubiquity-os/command-demo · Nudge to claim DEMO currency</title>
-<link>https://github.com/ubiquity-os/command-demo/issues/15</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/command-demo/issues/15</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$112.50 · ubiquity-os-marketplace/text-vector-embeddings · Redact switch</title>
-<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/23</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/23</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · vuejs/vetur · Use Vue component&#x27;s Props type parameter for prop type validation</title>
-<link>https://github.com/vuejs/vetur/issues/2344</link>
-<guid isPermaLink="true">https://github.com/vuejs/vetur/issues/2344</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>issuehunt · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · effector/effector · Perf tests on real devices</title>
-<link>https://github.com/effector/effector/issues/161</link>
-<guid isPermaLink="true">https://github.com/effector/effector/issues/161</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>issuehunt · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · egoist/majo · Separate the majo instance and middleware context</title>
-<link>https://github.com/egoist/majo/issues/12</link>
-<guid isPermaLink="true">https://github.com/egoist/majo/issues/12</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>issuehunt · 0 tries · TypeScript</description>
 </item>
 </channel></rss>

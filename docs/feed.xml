@@ -3,7 +3,7 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Mon, 30 Nov 2026 17:04:43 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:48:45 +0000</lastBuildDate>
 <item>
 <title>$2,000 · Spectral-Finance/lux · Web3 Wallet Management and Transaction Infrastructure $2,000</title>
 <link>https://github.com/Spectral-Finance/lux/issues/73</link>
@@ -31,13 +31,6 @@
 <guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/77</guid>
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
 <description>labeled · 0 tries · Elixir</description>
-</item>
-<item>
-<title>$150 · HHS/simpler-grants-gov · Add pagination to Application List view page</title>
-<link>https://github.com/HHS/simpler-grants-gov/issues/6832</link>
-<guid isPermaLink="true">https://github.com/HHS/simpler-grants-gov/issues/6832</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · Python</description>
 </item>
 <item>
 <title>$300 · OrcaSlicer/OrcaSlicer · Global non-interference travel option [$300 Bounty]</title>
@@ -353,5 +346,12 @@
 <guid isPermaLink="true">https://github.com/gajus/flow-runtime/issues/165</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>issuehunt · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$200 · shanalikhan/code-settings-sync · Suggestion: Allow upload to repository</title>
+<link>https://github.com/shanalikhan/code-settings-sync/issues/413</link>
+<guid isPermaLink="true">https://github.com/shanalikhan/code-settings-sync/issues/413</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · TypeScript</description>
 </item>
 </channel></rss>

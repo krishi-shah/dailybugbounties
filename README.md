@@ -19,7 +19,7 @@ Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opir
 ## Today's top bounties
 
 <!-- FEED:START -->
-**48 open bounties worth $29,230** · 0 new today · 26 with nobody trying yet · updated 2026-12-05 14:28 UTC
+**48 open bounties worth $29,230** · 0 new today · 26 with nobody trying yet · updated 2026-12-05 23:19 UTC
 
 **Sources:** DevPool 38 · Label 5 · Title 4 · Superteam 3  
 **Pays via:** Crypto wallet 41 · Ask maintainer 7 · **✅ Verified payers:** 36  
@@ -31,10 +31,10 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$10** | [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01…](https://github.com/auscaster/frantic-board/issues/615) | [auscaster/frantic-board](https://github.com/auscaster/frantic-board) | 1,311 | Shell | Label, Title · Ask maintainer | 0 | 1 | 3d |
+| **$10** | [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01…](https://github.com/auscaster/frantic-board/issues/615) | [auscaster/frantic-board](https://github.com/auscaster/frantic-board) | 1,314 | Shell | Label, Title · Ask maintainer | 0 | 1 | 3d |
 | **$550** | [Best Ukrainian Student Projects – Dev3Pack Hackathon](https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon/) | [Superteam Ukraine](https://superteam.fun/earn/s/superteamua/) |  |  | Superteam · Crypto wallet | 6 sub |  | due 4d |
-| **$200** | [\[Bounty $200\] security: whoop-app — seven /tools/* routes trust body uid and r…](https://github.com/BasedHardware/omi/issues/14453) | [BasedHardware/omi](https://github.com/BasedHardware/omi) | 14,107 | Python | Title · Ask maintainer | 0 |  | 78d |
-| **$300** | [Global non-interference travel option \[$300 Bounty\]](https://github.com/OrcaSlicer/OrcaSlicer/issues/17866) | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 16,777 | C++ | Title · Ask maintainer | 0 | 4 | 11d |
+| **$200** | [\[Bounty $200\] security: whoop-app — seven /tools/* routes trust body uid and r…](https://github.com/BasedHardware/omi/issues/14453) | [BasedHardware/omi](https://github.com/BasedHardware/omi) | 14,109 | Python | Title · Ask maintainer | 0 |  | 78d |
+| **$300** | [Global non-interference travel option \[$300 Bounty\]](https://github.com/OrcaSlicer/OrcaSlicer/issues/17866) | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 16,786 | C++ | Title · Ask maintainer | 0 | 4 | 11d |
 | **$75** | [Apply the health-check deadline to response decoding](https://github.com/ubiquity/stake.ubq.fi/issues/45) | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 1 |  | 64d |
 | **$75** | [Dismiss reverted-receipt toasts when the status clears](https://github.com/ubiquity/stake.ubq.fi/issues/44) | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 2 |  | 64d |
 | **$75** | [Resolve the selected RPC when each request is made](https://github.com/ubiquity/stake.ubq.fi/issues/43) | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 1 |  | 64d |
@@ -61,8 +61,8 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 | **$1,200** | [Integrate Liquity V1 Stability Pool for LUSD Collateral Yield](https://github.com/ubiquity/ubiquity-dollar/issues/997) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 40 | Solidity | DevPool · Crypto wallet | 0 |  | 1y |
 | **$1,200** | [GitHub Decoupling](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
 | **$600** | [Specialized Prompts](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/340) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
-| **$85** | [\[BOUNTY\] Support Play Integrity over remote DroidGuard + Server/Guide \[$85\]](https://github.com/microg/GmsCore/issues/2851) | [microg/GmsCore](https://github.com/microg/GmsCore) | 15,604 | Java | Label · Ask maintainer | 0 | 8 | 1y |
-| **$2,340** | [\[BOUNTY\] WearOS Support \[$2340\]](https://github.com/microg/GmsCore/issues/2843) | [microg/GmsCore](https://github.com/microg/GmsCore) | 15,604 | Java | Label, Title · Ask maintainer | 0 | 9 | 1y |
+| **$85** | [\[BOUNTY\] Support Play Integrity over remote DroidGuard + Server/Guide \[$85\]](https://github.com/microg/GmsCore/issues/2851) | [microg/GmsCore](https://github.com/microg/GmsCore) | 15,610 | Java | Label · Ask maintainer | 0 | 8 | 1y |
+| **$2,340** | [\[BOUNTY\] WearOS Support \[$2340\]](https://github.com/microg/GmsCore/issues/2843) | [microg/GmsCore](https://github.com/microg/GmsCore) | 15,610 | Java | Label, Title · Ask maintainer | 0 | 9 | 1y |
 | **$225** | [Retry and token limits](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
 | **$75** | [Multiple Matchmaking Comments](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/94) | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
 | **$300** | [premade configs that are hands-off for partners](https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/43) | [ubiquity-os/ubiquity-os-plugin-installer](https://github.com/ubiquity-os/ubiquity-os-plugin-installer) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 0 | 1 | 1y |
@@ -89,7 +89,7 @@ Plus 55 older bounties on issues opened more than two years ago and 6 crowded on
 | **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 92 sub |  | due 37d |
 | **$2,600** | [\[Contribution\] BusKill](https://github.com/QubesOS/qubes-issues/issues/10567) | [QubesOS/qubes-issues](https://github.com/QubesOS/qubes-issues) | 625 |  | Label · Ask maintainer | 0 |  | 327d |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 40 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
-| **$2,340** | [\[BOUNTY\] WearOS Support \[$2340\]](https://github.com/microg/GmsCore/issues/2843) | [microg/GmsCore](https://github.com/microg/GmsCore) | 15,604 | Java | Label, Title · Ask maintainer | 0 | 9 | 1y |
+| **$2,340** | [\[BOUNTY\] WearOS Support \[$2340\]](https://github.com/microg/GmsCore/issues/2843) | [microg/GmsCore](https://github.com/microg/GmsCore) | 15,610 | Java | Label, Title · Ask maintainer | 0 | 9 | 1y |
 | **$2,000** | [Discord Core Prisms, Lenses and Beams Implementation ($2000)](https://github.com/Spectral-Finance/lux/issues/57) | [Spectral-Finance/lux](https://github.com/Spectral-Finance/lux) | 143 | Elixir | Label · Ask maintainer | 3 | 5 | 1y |
 | **$1,800** | [UbiquityOS Sprint Management Dashboard](https://github.com/ubiquity-os/.github/issues/14) | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 1 |  | 353d |
 | **$1,200** | [Integrate Liquity V1 Stability Pool for LUSD Collateral Yield](https://github.com/ubiquity/ubiquity-dollar/issues/997) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 40 | Solidity | DevPool · Crypto wallet | 0 |  | 1y |
@@ -116,10 +116,10 @@ Find a real vulnerability, get paid. These aren't fixed price tasks: programs pa
 | **$3,000,000** | [Chainlink](https://immunefi.com/bug-bounty/chainlink/) | Go, Rust, Solidity | yes |
 | **$2,500,000** | [Hyperlane](https://immunefi.com/bug-bounty/hyperlane/) | NextJS, Solidity | yes |
 | **$2,000,042** | [Optimism](https://immunefi.com/bug-bounty/optimism/) | C/C++, Go, Solidity | yes |
+| **$2,000,000** | [Lido](https://immunefi.com/bug-bounty/lido/) | Solidity, Vyper | no |
 | **$2,000,000** | [Rhino.fi](https://immunefi.com/bug-bounty/rhinofi/) | Solidity | no |
 | **$2,000,000** | [Arbitrum](https://immunefi.com/bug-bounty/arbitrum/) | Solidity | yes |
 | **$2,000,000** | [Lido Lend](https://immunefi.com/bug-bounty/lido-lend/) | Solidity, Typescript | no |
-| **$2,000,000** | [Lido](https://immunefi.com/bug-bounty/lido/) | Solidity, Vyper | no |
 <!-- FEED:END -->
 
 ## How it works

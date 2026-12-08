@@ -3,7 +3,14 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Mon, 07 Dec 2026 17:19:48 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 05:44:33 +0000</lastBuildDate>
+<item>
+<title>$1,000 · Superteam Vietnam · Build Station: Winter Challenge | Race Updates</title>
+<link>https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</link>
+<guid isPermaLink="true">https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<description>superteam · 0 tries · </description>
+</item>
 <item>
 <title>$75 · ubiquity-os-marketplace/text-vector-embeddings · Formal Deduplication</title>
 <link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74</link>
@@ -24,13 +31,6 @@
 <guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/83</guid>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 <description>labeled · 3 tries · Elixir</description>
-</item>
-<item>
-<title>$550 · Superteam Ukraine · Best Ukrainian Student Projects – Dev3Pack Hackathon</title>
-<link>https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon/</link>
-<guid isPermaLink="true">https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon/</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<description>superteam · 0 tries · </description>
 </item>
 <item>
 <title>$10 · auscaster/frantic-board · Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)</title>
@@ -215,13 +215,6 @@
 <description>devpool · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$600 · ubiquity/pay.ubq.fi · Cow Swap Cash Out</title>
-<link>https://github.com/ubiquity/pay.ubq.fi/issues/386</link>
-<guid isPermaLink="true">https://github.com/ubiquity/pay.ubq.fi/issues/386</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
 <title>$600 · ubiquity/arbitrage-bot · Arbitrage bot</title>
 <link>https://github.com/ubiquity/arbitrage-bot/issues/3</link>
 <guid isPermaLink="true">https://github.com/ubiquity/arbitrage-bot/issues/3</guid>
@@ -353,5 +346,12 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/26</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · </description>
+</item>
+<item>
+<title>$225 · ubiquity-os-marketplace/text-conversation-rewards · Retry and token limits</title>
+<link>https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
 </item>
 </channel></rss>

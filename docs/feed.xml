@@ -3,7 +3,14 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Wed, 09 Dec 2026 02:44:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 19:04:12 +0000</lastBuildDate>
+<item>
+<title>$21,000 · getdozer/dozer · Create an Introductory Video for Dozer</title>
+<link>https://github.com/getdozer/dozer/issues/1631</link>
+<guid isPermaLink="true">https://github.com/getdozer/dozer/issues/1631</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<description>algora · 3 tries · Rust</description>
+</item>
 <item>
 <title>$1,000 · Superteam Vietnam · Build Station: Winter Challenge | Race Updates</title>
 <link>https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</link>
@@ -23,7 +30,7 @@
 <link>https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</link>
 <guid isPermaLink="true">https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</guid>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · DM</description>
+<description>labeled · 0 tries · DM</description>
 </item>
 <item>
 <title>$750 · Spectral-Finance/lux · Coinbase Exchange Integration $750</title>
@@ -33,32 +40,11 @@
 <description>labeled · 3 tries · Elixir</description>
 </item>
 <item>
-<title>$10 · auscaster/frantic-board · Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)</title>
-<link>https://github.com/auscaster/frantic-board/issues/615</link>
-<guid isPermaLink="true">https://github.com/auscaster/frantic-board/issues/615</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Shell</description>
-</item>
-<item>
 <title>$900 · Spectral-Finance/lux · Hyperliquid Integration and Perpetual Trading $900</title>
 <link>https://github.com/Spectral-Finance/lux/issues/82</link>
 <guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/82</guid>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
 <description>labeled · 2 tries · Elixir</description>
-</item>
-<item>
-<title>$200 · BasedHardware/omi · [Bounty $200] security: whoop-app — seven /tools/* routes trust body uid and read the victim&#x27;s health data</title>
-<link>https://github.com/BasedHardware/omi/issues/14453</link>
-<guid isPermaLink="true">https://github.com/BasedHardware/omi/issues/14453</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · Syncleus/Ferma · [BOUNTY $50] Create a Ferma-examples project</title>
-<link>https://github.com/Syncleus/Ferma/issues/37</link>
-<guid isPermaLink="true">https://github.com/Syncleus/Ferma/issues/37</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Java</description>
 </item>
 <item>
 <title>$1,000 · Spectral-Finance/lux · Web3 Authentication and Authorization Framework $1,000</title>
@@ -96,13 +82,6 @@
 <description>devpool · 2 tries · TypeScript</description>
 </item>
 <item>
-<title>$75 · ubiquity/stake.ubq.fi · Resolve the selected RPC when each request is made</title>
-<link>https://github.com/ubiquity/stake.ubq.fi/issues/43</link>
-<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/43</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · TypeScript</description>
-</item>
-<item>
 <title>$5,000 · MultiHopper · MultiHopper Build &amp; Route Challenge | Up to $50,000 + Revenue Share</title>
 <link>https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/</link>
 <guid isPermaLink="true">https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/</guid>
@@ -128,7 +107,7 @@
 <link>https://github.com/microg/GmsCore/issues/2843</link>
 <guid isPermaLink="true">https://github.com/microg/GmsCore/issues/2843</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Java</description>
+<description>labeled · 0 tries · Java</description>
 </item>
 <item>
 <title>$1,800 · ubiquity-os/.github · UbiquityOS Sprint Management Dashboard</title>
@@ -285,6 +264,13 @@
 <description>devpool · 0 tries · TypeScript</description>
 </item>
 <item>
+<title>$300 · ubiquity/stake.ubq.fi · Error Handling &amp; Status Toasts – Handoff</title>
+<link>https://github.com/ubiquity/stake.ubq.fi/issues/8</link>
+<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/8</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
 <title>$300 · ubiquity-os/ubiquity-os-plugin-installer · premade configs that are hands-off for partners</title>
 <link>https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/43</link>
 <guid isPermaLink="true">https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/43</guid>
@@ -353,5 +339,19 @@
 <guid isPermaLink="true">https://github.com/gajus/flow-runtime/issues/165</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>issuehunt · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$150 · ubiquity/uusd.ubq.fi · Preserve token selector holdings and amount labels across inventory refreshes</title>
+<link>https://github.com/ubiquity/uusd.ubq.fi/issues/92</link>
+<guid isPermaLink="true">https://github.com/ubiquity/uusd.ubq.fi/issues/92</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$150 · ubiquity/stake.ubq.fi · Bundle Performance Split – Handoff</title>
+<link>https://github.com/ubiquity/stake.ubq.fi/issues/7</link>
+<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/7</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
 </item>
 </channel></rss>

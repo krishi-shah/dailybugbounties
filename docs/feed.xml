@@ -3,7 +3,7 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Tue, 08 Dec 2026 05:44:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:44:42 +0000</lastBuildDate>
 <item>
 <title>$1,000 · Superteam Vietnam · Build Station: Winter Challenge | Race Updates</title>
 <link>https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</link>
@@ -89,13 +89,6 @@
 <description>labeled · 3 tries · Elixir</description>
 </item>
 <item>
-<title>$75 · ubiquity/stake.ubq.fi · Apply the health-check deadline to response decoding</title>
-<link>https://github.com/ubiquity/stake.ubq.fi/issues/45</link>
-<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/45</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · TypeScript</description>
-</item>
-<item>
 <title>$75 · ubiquity/stake.ubq.fi · Dismiss reverted-receipt toasts when the status clears</title>
 <link>https://github.com/ubiquity/stake.ubq.fi/issues/44</link>
 <guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/44</guid>
@@ -106,13 +99,6 @@
 <title>$75 · ubiquity/stake.ubq.fi · Resolve the selected RPC when each request is made</title>
 <link>https://github.com/ubiquity/stake.ubq.fi/issues/43</link>
 <guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/43</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$75 · ubiquity/stake.ubq.fi · Pass transport factories to viem&#x27;s fallback</title>
-<link>https://github.com/ubiquity/stake.ubq.fi/issues/42</link>
-<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/42</guid>
 <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 1 tries · TypeScript</description>
 </item>
@@ -353,5 +339,19 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$200 · dictation-toolbox/Caster · Integration with OS accessibility APIs</title>
+<link>https://github.com/dictation-toolbox/Caster/issues/814</link>
+<guid isPermaLink="true">https://github.com/dictation-toolbox/Caster/issues/814</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · Python</description>
+</item>
+<item>
+<title>$200 · gajus/flow-runtime · webpack loader</title>
+<link>https://github.com/gajus/flow-runtime/issues/165</link>
+<guid isPermaLink="true">https://github.com/gajus/flow-runtime/issues/165</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · JavaScript</description>
 </item>
 </channel></rss>

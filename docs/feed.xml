@@ -3,7 +3,21 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Thu, 10 Dec 2026 20:59:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:04:27 +0000</lastBuildDate>
+<item>
+<title>$50 · JuliaPlots/Plots.jl · Bounty Board</title>
+<link>https://github.com/JuliaPlots/Plots.jl/issues/4786</link>
+<guid isPermaLink="true">https://github.com/JuliaPlots/Plots.jl/issues/4786</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled, title · 0 tries · Julia</description>
+</item>
+<item>
+<title>$15 · jenkinsci/build-monitor-plugin · Support for Multibranch Pipelines [$15]</title>
+<link>https://github.com/jenkinsci/build-monitor-plugin/issues/246</link>
+<guid isPermaLink="true">https://github.com/jenkinsci/build-monitor-plugin/issues/246</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · Java</description>
+</item>
 <item>
 <title>$20 · shanalikhan/code-settings-sync · Compare Local &amp; Gist Settings | Show &amp; upload only changes </title>
 <link>https://github.com/shanalikhan/code-settings-sync/issues/508</link>
@@ -339,19 +353,5 @@
 <guid isPermaLink="true">https://github.com/dictation-toolbox/Caster/issues/814</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>issuehunt · 0 tries · Python</description>
-</item>
-<item>
-<title>$200 · gajus/flow-runtime · webpack loader</title>
-<link>https://github.com/gajus/flow-runtime/issues/165</link>
-<guid isPermaLink="true">https://github.com/gajus/flow-runtime/issues/165</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>issuehunt · 0 tries · JavaScript</description>
-</item>
-<item>
-<title>$150 · ubiquity/uusd.ubq.fi · Preserve token selector holdings and amount labels across inventory refreshes</title>
-<link>https://github.com/ubiquity/uusd.ubq.fi/issues/92</link>
-<guid isPermaLink="true">https://github.com/ubiquity/uusd.ubq.fi/issues/92</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · TypeScript</description>
 </item>
 </channel></rss>

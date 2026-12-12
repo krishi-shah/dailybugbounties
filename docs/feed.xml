@@ -3,7 +3,14 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Fri, 11 Dec 2026 22:04:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 20:51:34 +0000</lastBuildDate>
+<item>
+<title>$50 · keepassxreboot/keepassxc · Suggest TOTP for entries using a web service [$50]</title>
+<link>https://github.com/keepassxreboot/keepassxc/issues/4096</link>
+<guid isPermaLink="true">https://github.com/keepassxreboot/keepassxc/issues/4096</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · C++</description>
+</item>
 <item>
 <title>$50 · JuliaPlots/Plots.jl · Bounty Board</title>
 <link>https://github.com/JuliaPlots/Plots.jl/issues/4786</link>
@@ -346,12 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$200 · dictation-toolbox/Caster · Integration with OS accessibility APIs</title>
-<link>https://github.com/dictation-toolbox/Caster/issues/814</link>
-<guid isPermaLink="true">https://github.com/dictation-toolbox/Caster/issues/814</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>issuehunt · 0 tries · Python</description>
 </item>
 </channel></rss>

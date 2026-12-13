@@ -3,7 +3,21 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Sat, 12 Dec 2026 20:51:34 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 20:01:34 +0000</lastBuildDate>
+<item>
+<title>$200 · BasedHardware/omi · [Bounty $200] iq-rating routes scrape + expose any uid&#x27;s memories/conversations with no auth</title>
+<link>https://github.com/BasedHardware/omi/issues/14430</link>
+<guid isPermaLink="true">https://github.com/BasedHardware/omi/issues/14430</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$50 · eliza-research/thenetwork · RentAHuman twin silently replaces a non-positive create_bounty amount with the $50 default</title>
+<link>https://github.com/eliza-research/thenetwork/issues/3188</link>
+<guid isPermaLink="true">https://github.com/eliza-research/thenetwork/issues/3188</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
 <item>
 <title>$50 · keepassxreboot/keepassxc · Suggest TOTP for entries using a web service [$50]</title>
 <link>https://github.com/keepassxreboot/keepassxc/issues/4096</link>
@@ -89,6 +103,13 @@
 <description>title · 0 tries · C++</description>
 </item>
 <item>
+<title>$400 · translate/pootle · $ 400 bounty to add user permission to allow projects creation in Pootle</title>
+<link>https://github.com/translate/pootle/issues/6187</link>
+<guid isPermaLink="true">https://github.com/translate/pootle/issues/6187</guid>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
 <title>$2,000 · Spectral-Finance/lux · Telegram Message Processing ($2,000)</title>
 <link>https://github.com/Spectral-Finance/lux/issues/63</link>
 <guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/63</guid>
@@ -107,7 +128,7 @@
 <link>https://github.com/ubiquity/stake.ubq.fi/issues/44</link>
 <guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/44</guid>
 <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 2 tries · TypeScript</description>
+<description>devpool · 3 tries · TypeScript</description>
 </item>
 <item>
 <title>$5,000 · MultiHopper · MultiHopper Build &amp; Route Challenge | Up to $50,000 + Revenue Share</title>
@@ -135,7 +156,7 @@
 <link>https://github.com/microg/GmsCore/issues/2843</link>
 <guid isPermaLink="true">https://github.com/microg/GmsCore/issues/2843</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Java</description>
+<description>labeled · 0 tries · Java</description>
 </item>
 <item>
 <title>$1,800 · ubiquity-os/.github · UbiquityOS Sprint Management Dashboard</title>
@@ -332,26 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/48</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · </description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; With Config v3</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/47</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/47</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · </description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Check dev experience on starting an issue</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/26</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/26</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · </description>
-</item>
-<item>
-<title>$225 · ubiquity-os-marketplace/text-conversation-rewards · Retry and token limits</title>
-<link>https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · TypeScript</description>
 </item>
 </channel></rss>

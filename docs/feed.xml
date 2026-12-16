@@ -3,7 +3,7 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Mon, 14 Dec 2026 22:51:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 01:20:12 +0000</lastBuildDate>
 <item>
 <title>$200 · BasedHardware/omi · [Bounty $200] iq-rating routes scrape + expose any uid&#x27;s memories/conversations with no auth</title>
 <link>https://github.com/BasedHardware/omi/issues/14430</link>
@@ -24,13 +24,6 @@
 <guid isPermaLink="true">https://github.com/keepassxreboot/keepassxc/issues/4096</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <description>labeled · 0 tries · C++</description>
-</item>
-<item>
-<title>$50 · JuliaPlots/Plots.jl · Bounty Board</title>
-<link>https://github.com/JuliaPlots/Plots.jl/issues/4786</link>
-<guid isPermaLink="true">https://github.com/JuliaPlots/Plots.jl/issues/4786</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Julia</description>
 </item>
 <item>
 <title>$15 · jenkinsci/build-monitor-plugin · Support for Multibranch Pipelines [$15]</title>
@@ -351,6 +344,13 @@
 <title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; Contributor Class v2</title>
 <link>https://github.com/ubiquity-os/plugins-wishlist/issues/48</link>
 <guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/48</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · </description>
+</item>
+<item>
+<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; With Config v3</title>
+<link>https://github.com/ubiquity-os/plugins-wishlist/issues/47</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/47</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · </description>
 </item>

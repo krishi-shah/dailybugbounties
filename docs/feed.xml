@@ -3,7 +3,28 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Wed, 16 Dec 2026 01:20:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:04:35 +0000</lastBuildDate>
+<item>
+<title>$3,000 · commaai/opendbc · [$3000 bounty] BYD port</title>
+<link>https://github.com/commaai/opendbc/issues/2017</link>
+<guid isPermaLink="true">https://github.com/commaai/opendbc/issues/2017</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$2,000 · Spectral-Finance/lux · YouTube Analytics and Growth Engine $2,000</title>
+<link>https://github.com/Spectral-Finance/lux/issues/72</link>
+<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/72</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled · 1 tries · Elixir</description>
+</item>
+<item>
+<title>$1,000 · commaai/openpilot · Ship Ubuntu 24.04 + mainline kernel to master</title>
+<link>https://github.com/commaai/openpilot/issues/32386</link>
+<guid isPermaLink="true">https://github.com/commaai/openpilot/issues/32386</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · Python</description>
+</item>
 <item>
 <title>$200 · BasedHardware/omi · [Bounty $200] iq-rating routes scrape + expose any uid&#x27;s memories/conversations with no auth</title>
 <link>https://github.com/BasedHardware/omi/issues/14430</link>
@@ -66,13 +87,6 @@
 <guid isPermaLink="true">https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</guid>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description>labeled · 0 tries · DM</description>
-</item>
-<item>
-<title>$750 · Spectral-Finance/lux · Coinbase Exchange Integration $750</title>
-<link>https://github.com/Spectral-Finance/lux/issues/83</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/83</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 3 tries · Elixir</description>
 </item>
 <item>
 <title>$900 · Spectral-Finance/lux · Hyperliquid Integration and Perpetual Trading $900</title>
@@ -339,19 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; Contributor Class v2</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/48</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/48</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · </description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; With Config v3</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/47</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/47</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · </description>
 </item>
 </channel></rss>

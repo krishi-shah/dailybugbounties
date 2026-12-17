@@ -3,7 +3,14 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Wed, 16 Dec 2026 23:29:30 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:46:31 +0000</lastBuildDate>
+<item>
+<title>$100 · flowdriveai/flowpilot · BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.</title>
+<link>https://github.com/flowdriveai/flowpilot/issues/46</link>
+<guid isPermaLink="true">https://github.com/flowdriveai/flowpilot/issues/46</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled, title · 0 tries · C</description>
+</item>
 <item>
 <title>$3,000 · commaai/opendbc · [$3000 bounty] BYD port</title>
 <link>https://github.com/commaai/opendbc/issues/2017</link>
@@ -87,6 +94,13 @@
 <guid isPermaLink="true">https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</guid>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <description>labeled · 0 tries · DM</description>
+</item>
+<item>
+<title>$900 · Spectral-Finance/lux · Hyperliquid Integration and Perpetual Trading $900</title>
+<link>https://github.com/Spectral-Finance/lux/issues/82</link>
+<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/82</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<description>labeled · 2 tries · Elixir</description>
 </item>
 <item>
 <title>$1,000 · Spectral-Finance/lux · Web3 Authentication and Authorization Framework $1,000</title>
@@ -339,19 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity/.github/issues/123</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$300 · ubiquity-os-marketplace/text-vector-embeddings · Improving Recommendations</title>
-<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; Contributor Class v2</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/48</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/48</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · </description>
 </item>
 </channel></rss>

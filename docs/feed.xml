@@ -3,7 +3,7 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 11:46:31 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:19:02 +0000</lastBuildDate>
 <item>
 <title>$100 · flowdriveai/flowpilot · BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.</title>
 <link>https://github.com/flowdriveai/flowpilot/issues/46</link>
@@ -26,13 +26,6 @@
 <description>labeled · 1 tries · Elixir</description>
 </item>
 <item>
-<title>$1,000 · commaai/openpilot · Ship Ubuntu 24.04 + mainline kernel to master</title>
-<link>https://github.com/commaai/openpilot/issues/32386</link>
-<guid isPermaLink="true">https://github.com/commaai/openpilot/issues/32386</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · Python</description>
-</item>
-<item>
 <title>$200 · BasedHardware/omi · [Bounty $200] iq-rating routes scrape + expose any uid&#x27;s memories/conversations with no auth</title>
 <link>https://github.com/BasedHardware/omi/issues/14430</link>
 <guid isPermaLink="true">https://github.com/BasedHardware/omi/issues/14430</guid>
@@ -45,27 +38,6 @@
 <guid isPermaLink="true">https://github.com/eliza-research/thenetwork/issues/3188</guid>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · keepassxreboot/keepassxc · Suggest TOTP for entries using a web service [$50]</title>
-<link>https://github.com/keepassxreboot/keepassxc/issues/4096</link>
-<guid isPermaLink="true">https://github.com/keepassxreboot/keepassxc/issues/4096</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · C++</description>
-</item>
-<item>
-<title>$15 · jenkinsci/build-monitor-plugin · Support for Multibranch Pipelines [$15]</title>
-<link>https://github.com/jenkinsci/build-monitor-plugin/issues/246</link>
-<guid isPermaLink="true">https://github.com/jenkinsci/build-monitor-plugin/issues/246</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · Java</description>
-</item>
-<item>
-<title>$20 · shanalikhan/code-settings-sync · Compare Local &amp; Gist Settings | Show &amp; upload only changes </title>
-<link>https://github.com/shanalikhan/code-settings-sync/issues/508</link>
-<guid isPermaLink="true">https://github.com/shanalikhan/code-settings-sync/issues/508</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$21,000 · getdozer/dozer · Create an Introductory Video for Dozer</title>
@@ -89,27 +61,6 @@
 <description>devpool · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$100 · SPLURT-Station/S.P.L.U.R.T-tg · [BOUNTY] Genital size completion/respriting $100+</title>
-<link>https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</link>
-<guid isPermaLink="true">https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · DM</description>
-</item>
-<item>
-<title>$900 · Spectral-Finance/lux · Hyperliquid Integration and Perpetual Trading $900</title>
-<link>https://github.com/Spectral-Finance/lux/issues/82</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/82</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 2 tries · Elixir</description>
-</item>
-<item>
-<title>$1,000 · Spectral-Finance/lux · Web3 Authentication and Authorization Framework $1,000</title>
-<link>https://github.com/Spectral-Finance/lux/issues/77</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/77</guid>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · Elixir</description>
-</item>
-<item>
 <title>$300 · OrcaSlicer/OrcaSlicer · Global non-interference travel option [$300 Bounty]</title>
 <link>https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</link>
 <guid isPermaLink="true">https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</guid>
@@ -122,20 +73,6 @@
 <guid isPermaLink="true">https://github.com/translate/pootle/issues/6187</guid>
 <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$2,000 · Spectral-Finance/lux · Telegram Message Processing ($2,000)</title>
-<link>https://github.com/Spectral-Finance/lux/issues/63</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/63</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled · 3 tries · Elixir</description>
-</item>
-<item>
-<title>$2,000 · Spectral-Finance/lux · Discord Core Prisms, Lenses and Beams Implementation ($2000)</title>
-<link>https://github.com/Spectral-Finance/lux/issues/57</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/57</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled · 3 tries · Elixir</description>
 </item>
 <item>
 <title>$75 · ubiquity/stake.ubq.fi · Dismiss reverted-receipt toasts when the status clears</title>
@@ -152,13 +89,6 @@
 <description>superteam · 0 tries · </description>
 </item>
 <item>
-<title>$2,600 · QubesOS/qubes-issues · [Contribution] BusKill</title>
-<link>https://github.com/QubesOS/qubes-issues/issues/10567</link>
-<guid isPermaLink="true">https://github.com/QubesOS/qubes-issues/issues/10567</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · </description>
-</item>
-<item>
 <title>$2,400 · ubiquity/ubiquity-dollar · Add `UUSD` and `UBQ` tokens to popular services</title>
 <link>https://github.com/ubiquity/ubiquity-dollar/issues/984</link>
 <guid isPermaLink="true">https://github.com/ubiquity/ubiquity-dollar/issues/984</guid>
@@ -170,7 +100,7 @@
 <link>https://github.com/microg/GmsCore/issues/2843</link>
 <guid isPermaLink="true">https://github.com/microg/GmsCore/issues/2843</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Java</description>
+<description>title · 0 tries · Java</description>
 </item>
 <item>
 <title>$1,800 · ubiquity-os/.github · UbiquityOS Sprint Management Dashboard</title>
@@ -351,6 +281,76 @@
 <title>$300 · ubiquity/.github · New Proposal Router</title>
 <link>https://github.com/ubiquity/.github/issues/123</link>
 <guid isPermaLink="true">https://github.com/ubiquity/.github/issues/123</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$300 · ubiquity-os-marketplace/text-vector-embeddings · Improving Recommendations</title>
+<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; Contributor Class v2</title>
+<link>https://github.com/ubiquity-os/plugins-wishlist/issues/48</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/48</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · </description>
+</item>
+<item>
+<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; With Config v3</title>
+<link>https://github.com/ubiquity-os/plugins-wishlist/issues/47</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/47</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · </description>
+</item>
+<item>
+<title>$300 · ubiquity-os/plugins-wishlist · Check dev experience on starting an issue</title>
+<link>https://github.com/ubiquity-os/plugins-wishlist/issues/26</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/26</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · </description>
+</item>
+<item>
+<title>$225 · ubiquity-os-marketplace/text-conversation-rewards · Retry and token limits</title>
+<link>https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$200 · dictation-toolbox/Caster · Integration with OS accessibility APIs</title>
+<link>https://github.com/dictation-toolbox/Caster/issues/814</link>
+<guid isPermaLink="true">https://github.com/dictation-toolbox/Caster/issues/814</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · Python</description>
+</item>
+<item>
+<title>$150 · ubiquity/uusd.ubq.fi · Preserve token selector holdings and amount labels across inventory refreshes</title>
+<link>https://github.com/ubiquity/uusd.ubq.fi/issues/92</link>
+<guid isPermaLink="true">https://github.com/ubiquity/uusd.ubq.fi/issues/92</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$150 · ubiquity/stake.ubq.fi · Bundle Performance Split – Handoff</title>
+<link>https://github.com/ubiquity/stake.ubq.fi/issues/7</link>
+<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/7</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$150 · ubiquity-os/command-demo · Nudge to claim DEMO currency</title>
+<link>https://github.com/ubiquity-os/command-demo/issues/15</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os/command-demo/issues/15</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>devpool · 1 tries · TypeScript</description>
+</item>
+<item>
+<title>$112.50 · ubiquity-os-marketplace/text-vector-embeddings · Redact switch</title>
+<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/23</link>
+<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/23</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · TypeScript</description>
 </item>

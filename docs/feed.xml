@@ -3,41 +3,13 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 21:19:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:25:42 +0000</lastBuildDate>
 <item>
 <title>$100 · flowdriveai/flowpilot · BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.</title>
 <link>https://github.com/flowdriveai/flowpilot/issues/46</link>
 <guid isPermaLink="true">https://github.com/flowdriveai/flowpilot/issues/46</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · C</description>
-</item>
-<item>
-<title>$3,000 · commaai/opendbc · [$3000 bounty] BYD port</title>
-<link>https://github.com/commaai/opendbc/issues/2017</link>
-<guid isPermaLink="true">https://github.com/commaai/opendbc/issues/2017</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$2,000 · Spectral-Finance/lux · YouTube Analytics and Growth Engine $2,000</title>
-<link>https://github.com/Spectral-Finance/lux/issues/72</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/72</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 1 tries · Elixir</description>
-</item>
-<item>
-<title>$200 · BasedHardware/omi · [Bounty $200] iq-rating routes scrape + expose any uid&#x27;s memories/conversations with no auth</title>
-<link>https://github.com/BasedHardware/omi/issues/14430</link>
-<guid isPermaLink="true">https://github.com/BasedHardware/omi/issues/14430</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · eliza-research/thenetwork · RentAHuman twin silently replaces a non-positive create_bounty amount with the $50 default</title>
-<link>https://github.com/eliza-research/thenetwork/issues/3188</link>
-<guid isPermaLink="true">https://github.com/eliza-research/thenetwork/issues/3188</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
+<description>labeled · 0 tries · C</description>
 </item>
 <item>
 <title>$21,000 · getdozer/dozer · Create an Introductory Video for Dozer</title>
@@ -61,17 +33,10 @@
 <description>devpool · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$300 · OrcaSlicer/OrcaSlicer · Global non-interference travel option [$300 Bounty]</title>
-<link>https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</link>
-<guid isPermaLink="true">https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · C++</description>
-</item>
-<item>
-<title>$400 · translate/pootle · $ 400 bounty to add user permission to allow projects creation in Pootle</title>
-<link>https://github.com/translate/pootle/issues/6187</link>
-<guid isPermaLink="true">https://github.com/translate/pootle/issues/6187</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+<title>$50 · sybil-solutions/local-ai-registry · Support: NVIDIA GeForce RTX 5060 Laptop GPU 8 GB (Blackwell) + $50 bounty request</title>
+<link>https://github.com/sybil-solutions/local-ai-registry/issues/370</link>
+<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/370</guid>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
 </item>
 <item>
@@ -94,13 +59,6 @@
 <guid isPermaLink="true">https://github.com/ubiquity/ubiquity-dollar/issues/984</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · Solidity</description>
-</item>
-<item>
-<title>$2,340 · microg/GmsCore · [BOUNTY] WearOS Support [$2340]</title>
-<link>https://github.com/microg/GmsCore/issues/2843</link>
-<guid isPermaLink="true">https://github.com/microg/GmsCore/issues/2843</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Java</description>
 </item>
 <item>
 <title>$1,800 · ubiquity-os/.github · UbiquityOS Sprint Management Dashboard</title>
@@ -353,5 +311,47 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/23</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · vuejs/vetur · Use Vue component&#x27;s Props type parameter for prop type validation</title>
+<link>https://github.com/vuejs/vetur/issues/2344</link>
+<guid isPermaLink="true">https://github.com/vuejs/vetur/issues/2344</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 1 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · effector/effector · Perf tests on real devices</title>
+<link>https://github.com/effector/effector/issues/161</link>
+<guid isPermaLink="true">https://github.com/effector/effector/issues/161</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · egoist/majo · Separate the majo instance and middleware context</title>
+<link>https://github.com/egoist/majo/issues/12</link>
+<guid isPermaLink="true">https://github.com/egoist/majo/issues/12</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · egoist/vue-content-loader · Responsive</title>
+<link>https://github.com/egoist/vue-content-loader/issues/18</link>
+<guid isPermaLink="true">https://github.com/egoist/vue-content-loader/issues/18</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$100 · egoist/majo · Allow to source for multiple times</title>
+<link>https://github.com/egoist/majo/issues/9</link>
+<guid isPermaLink="true">https://github.com/egoist/majo/issues/9</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · egoist/codepan · add query string parameters for setting panel width</title>
+<link>https://github.com/egoist/codepan/issues/63</link>
+<guid isPermaLink="true">https://github.com/egoist/codepan/issues/63</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · JavaScript</description>
 </item>
 </channel></rss>

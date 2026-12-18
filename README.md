@@ -19,11 +19,11 @@ Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opir
 ## Today's top bounties
 
 <!-- FEED:START -->
-**37 open bounties worth $21,643** · 0 new today · 20 with nobody trying yet · updated 2026-12-18 11:25 UTC
+**41 open bounties worth $22,093** · 2 new today · 23 with nobody trying yet · updated 2026-12-18 21:12 UTC
 
-**Sources:** DevPool 33 · Superteam 3 · Title 1  
-**Pays via:** Crypto wallet 36 · Ask maintainer 1 · **✅ Verified payers:** 31  
-**Languages:** TypeScript 25 · Solidity 2 · Python 1 · JavaScript 1
+**Sources:** DevPool 33 · Title 5 · Superteam 3  
+**Pays via:** Crypto wallet 36 · Ask maintainer 5 · **✅ Verified payers:** 31  
+**Languages:** TypeScript 26 · Python 3 · Solidity 2 · C++ 1 · JavaScript 1
 
 ### 🆕 Latest bounties
 
@@ -31,8 +31,12 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 114 sub |  | due 32d |
+| **$50** | [Card support and $50 bounty request for NVIDIA GeForce RTX 2060 SUPER (8 GB)](https://github.com/sybil-solutions/local-ai-registry/issues/739) 🆕 | [sybil-solutions/local-ai-registry](https://github.com/sybil-solutions/local-ai-registry) | 560 | Python | Title · Ask maintainer | 0 |  | 0d |
+| **$50** | [Card support and $50 bounty request for NVIDIA RTX 3050 Laptop GPU (4 GB, non-Ti…](https://github.com/sybil-solutions/local-ai-registry/issues/736) 🆕 | [sybil-solutions/local-ai-registry](https://github.com/sybil-solutions/local-ai-registry) | 560 | Python | Title · Ask maintainer | 0 |  | 0d |
+| **$50** | [RentAHuman twin silently replaces a non-positive create_bounty amount with the $…](https://github.com/eliza-research/thenetwork/issues/3188) | [eliza-research/thenetwork](https://github.com/eliza-research/thenetwork) | 104 | TypeScript | Title · Ask maintainer | 0 |  | 6d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 118 sub |  | due 32d |
 | **$75** | [Formal Deduplication](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74) | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 0 | 1 | 1y |
+| **$300** | [Global non-interference travel option \[$300 Bounty\]](https://github.com/OrcaSlicer/OrcaSlicer/issues/17866) | [OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | 16,953 | C++ | Title · Ask maintainer | 0 | 5 | 24d |
 | **$50** | [Support: NVIDIA GeForce RTX 5060 Laptop GPU 8 GB (Blackwell) + $50 bounty reques…](https://github.com/sybil-solutions/local-ai-registry/issues/370) | [sybil-solutions/local-ai-registry](https://github.com/sybil-solutions/local-ai-registry) | 560 | Python | Title · Ask maintainer | 0 |  | 51d |
 | **$75** | [Dismiss reverted-receipt toasts when the status clears](https://github.com/ubiquity/stake.ubq.fi/issues/44) | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 3 |  | 77d |
 | **$18** | [Enable JavaScript inputs in the JSX lint recipe](https://github.com/ubiquity/ts-template/issues/106) | [ubiquity/ts-template](https://github.com/ubiquity/ts-template) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 0 |  | 77d |
@@ -66,21 +70,21 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 | **$450** | [Review Incentive Double Check Calculations](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/260) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
 | **$37.50** | [Set `organization/repository` names in the plugins' configs](https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/39) | [ubiquity-os/ubiquity-os-plugin-installer](https://github.com/ubiquity-os/ubiquity-os-plugin-installer) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 0 |  | 2y |
-| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 108 sub |  | due 24d |
+| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 109 sub |  | due 24d |
 | **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 49 sub |  | due 6d |
 
-Plus 50 older bounties on issues opened more than two years ago and 1 crowded ones with 10 or more PRs and attempts already: see [`data/bounties.json`](data/bounties.json).
+Plus 49 older bounties on issues opened more than two years ago: see [`data/bounties.json`](data/bounties.json).
 
 ### 💰 Biggest payouts right now
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 108 sub |  | due 24d |
+| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 109 sub |  | due 24d |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
 | **$1,800** | [UbiquityOS Sprint Management Dashboard](https://github.com/ubiquity-os/.github/issues/14) | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 1 |  | 1y |
 | **$1,200** | [Integrate Liquity V1 Stability Pool for LUSD Collateral Yield](https://github.com/ubiquity/ubiquity-dollar/issues/997) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 |  | 1y |
 | **$1,200** | [GitHub Decoupling](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 114 sub |  | due 32d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 118 sub |  | due 32d |
 | **$900** | [DevPool Directory Matchmaking UI](https://github.com/devpool-directory/devpool-directory-tasks/issues/63) | [devpool-directory/devpool-directory-tasks](https://github.com/devpool-directory/devpool-directory-tasks) ✅ | 1 |  | DevPool · Crypto wallet | 1 |  | 1y |
 | **$900** | [Nomic Embeddings Model for +10% Accuracy](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/111) | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 0 |  | 1y |
 | **$600** | [command-plan](https://github.com/ubiquity-os/plugins-wishlist/issues/78) | [ubiquity-os/plugins-wishlist](https://github.com/ubiquity-os/plugins-wishlist) ✅ | 0 |  | DevPool · Crypto wallet | 0 |  | 1y |
@@ -97,7 +101,7 @@ Find a real vulnerability, get paid. These aren't fixed price tasks: programs pa
 | **$25,000** | [Polyester](https://immunefi.com/audit-competition/audit-comp-polyester/) | Immunefi | due 2d |
 | **$21,000** | [Intmax V3](https://immunefi.com/audit-competition/audit-comp-intmax-v3/) | Immunefi | due 2d |
 
-**Top bug bounty programs** (141 live on Immunefi, biggest first)
+**Top bug bounty programs** (142 live on Immunefi, biggest first)
 
 | Up to | Program | Stack | KYC |
 |---:|---|---|:---:|

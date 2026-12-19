@@ -49,4 +49,11 @@ jobs:
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           COUNT=$(python -c "import json;d=json.load(open('data/bounties.json'));print(f\"{d['count']} bounties, \${d['total_usd']:,.0f}\")")
           git commit -m "feed: $COUNT ($(date -u +%F))"
-          git push
+          # Another run or a merge may have moved main meanwhile: replay this feed on top and retry.
+          # On a clash in generated files, this run's fresh data wins (-X theirs during a rebase).
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "push rejected, rebasing on the latest main (attempt $attempt)"
+            git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
+          done
+          exit 1

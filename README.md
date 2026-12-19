@@ -9,10 +9,13 @@
 
 **Every paid open source issue in one list. Newest first, updated every 12 hours.**
 
-Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opire**, **Expensify**, **Ubiquity DevPool**, **TaskBounty**, **Superteam Earn** and GitHub issues that carry a bounty label or a bounty in the title, plus security bug bounties and audit contests from **Immunefi** and **Sherlock**. It checks that each issue is still open, removes spam, and lists what's left newest first.
+## ⚡ Quick start
 
-📡 **RSS:** [`docs/feed.xml`](docs/feed.xml) for new bounties as they appear
-🧾 **JSON:** [`data/bounties.json`](data/bounties.json) if you want to build on it
+1. **See today's bounties:** scroll down to [Today's top bounties](#todays-top-bounties), or open [`data/bounties.json`](data/bounties.json).
+2. **Get new ones automatically:** add [`docs/feed.xml`](https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/docs/feed.xml) to any RSS reader.
+3. **Run it yourself:** `git clone https://github.com/krishi-shah/dailybugbounties && cd dailybugbounties && python -m dailybugbounties`. No dependencies, just Python 3.11 or newer.
+
+Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opire**, **Expensify**, **Ubiquity DevPool**, **TaskBounty**, **Superteam Earn** and GitHub issues that carry a bounty label or a bounty in the title, plus security bug bounties and audit contests from **Immunefi** and **Sherlock**. It checks that each issue is still open, removes spam, and lists what's left newest first.
 
 ⭐ Star the repo to keep it handy. It refreshes itself every 12 hours.
 

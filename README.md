@@ -22,7 +22,7 @@ Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opir
 ## Today's top bounties
 
 <!-- FEED:START -->
-**36 open bounties worth $20,180** · 0 new today · 9 with nobody trying yet · updated 2026-12-19 15:26 UTC
+**36 open bounties worth $20,180** · 0 new today · 9 with nobody trying yet · updated 2026-12-19 15:30 UTC
 
 **Sources:** DevPool 29 · Title 4 · Superteam 3  
 **Pays via:** Crypto wallet 32 · Ask maintainer 4 · **✅ Verified payers:** 27  

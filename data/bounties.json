@@ -39,6 +39,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/audit-competition/audit-comp-polyester/",
    "repo_full": "Polyester",
    "home_url": "https://polyester.com"
@@ -83,6 +84,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/",
    "repo_full": "Intmax V3",
    "home_url": "https://intmax.io/"
@@ -126,6 +128,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/sky/",
    "repo_full": "Sky",
    "home_url": null
@@ -170,6 +173,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/usdt0/",
    "repo_full": "USDT0",
    "home_url": null
@@ -215,6 +219,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/gmx/",
    "repo_full": "GMX",
    "home_url": null
@@ -256,6 +261,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/sparklend/",
    "repo_full": "Spark",
    "home_url": null
@@ -299,6 +305,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/stargate/",
    "repo_full": "Stargate",
    "home_url": "https://stargate.finance"
@@ -344,6 +351,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/layerzero/",
    "repo_full": "LayerZero",
    "home_url": "https://layerzero.network"
@@ -387,6 +395,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/olympus/",
    "repo_full": "Olympus",
    "home_url": null
@@ -433,6 +442,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/chainlink/",
    "repo_full": "Chainlink",
    "home_url": null
@@ -474,6 +484,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ethena/",
    "repo_full": "Ethena",
    "home_url": null
@@ -518,6 +529,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/hyperlane/",
    "repo_full": "Hyperlane",
    "home_url": null
@@ -564,6 +576,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/optimism/",
    "repo_full": "Optimism",
    "home_url": null
@@ -608,6 +621,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/lido/",
    "repo_full": "Lido",
    "home_url": "https://lido.fi"
@@ -651,6 +665,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/arbitrum/",
    "repo_full": "Arbitrum",
    "home_url": null
@@ -694,6 +709,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/rhinofi/",
    "repo_full": "Rhino.fi",
    "home_url": null
@@ -738,6 +754,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/lido-lend/",
    "repo_full": "Lido Lend",
    "home_url": "https://lend.lido.fi"
@@ -781,6 +798,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/gnosischain/",
    "repo_full": "Gnosis Chain",
    "home_url": null
@@ -826,6 +844,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/originprotocol/",
    "repo_full": "Origin Protocol",
    "home_url": "https://www.originprotocol.com/"
@@ -870,6 +889,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/listadao/",
    "repo_full": "Lista DAO",
    "home_url": null
@@ -913,6 +933,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/pancakeswap/",
    "repo_full": "PancakeSwap",
    "home_url": "https://pancake.xyz/"
@@ -956,6 +977,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/compoundfinance/",
    "repo_full": "Compound Finance",
    "home_url": null
@@ -997,6 +1019,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/immutable/",
    "repo_full": "Immutable",
    "home_url": "https://www.immutable.com/"
@@ -1041,6 +1064,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ondofinance/",
    "repo_full": "Ondo Finance",
    "home_url": null
@@ -1082,6 +1106,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/capyfi/",
    "repo_full": "CapyFi",
    "home_url": "https://app.capyfi.com"
@@ -1125,6 +1150,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/aave/",
    "repo_full": "AAVE",
    "home_url": null
@@ -1168,6 +1194,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/0x/",
    "repo_full": "0x",
    "home_url": null
@@ -1211,6 +1238,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/cowprotocol/",
    "repo_full": "CoW Protocol",
    "home_url": "https://cow.fi/"
@@ -1254,6 +1282,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/staderforeth/",
    "repo_full": "Stader for ETH",
    "home_url": null
@@ -1297,6 +1326,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/fluxfinance/",
    "repo_full": "Flux Finance",
    "home_url": null
@@ -1340,6 +1370,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/raydium/",
    "repo_full": "Raydium",
    "home_url": null
@@ -1383,6 +1414,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/paxos-labs/",
    "repo_full": "Paxos Labs",
    "home_url": "https://www.paxoslabs.com"
@@ -1426,6 +1458,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/orca/",
    "repo_full": "Formation (Orca)",
    "home_url": "https://orca.so"
@@ -1469,6 +1502,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/metric/",
    "repo_full": "Metric",
    "home_url": "https://www.metric.xyz"
@@ -1514,6 +1548,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/dexeprotocol/",
    "repo_full": "DeXe Protocol",
    "home_url": null
@@ -1558,6 +1593,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/sei/",
    "repo_full": "Sei",
    "home_url": null
@@ -1601,6 +1637,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/mETH/",
    "repo_full": "mETH Protocol",
    "home_url": null
@@ -1644,6 +1681,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/utix/",
    "repo_full": "Utix",
    "home_url": null
@@ -1688,6 +1726,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/maple/",
    "repo_full": "Maple",
    "home_url": "https://maple.finance/"
@@ -1731,6 +1770,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/aera/",
    "repo_full": "Aera",
    "home_url": "https://www.aera.finance/"
@@ -1775,6 +1815,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/instadapp/",
    "repo_full": "Instadapp",
    "home_url": null
@@ -1819,6 +1860,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/etherfi/",
    "repo_full": "Ether.fi",
    "home_url": null
@@ -1864,6 +1906,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/axelarnetwork/",
    "repo_full": "Axelar Network",
    "home_url": null
@@ -1905,6 +1948,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/lombard-finance/",
    "repo_full": "Lombard Finance",
    "home_url": "https://www.lombard.finance/"
@@ -1946,6 +1990,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-SmartContracts/",
    "repo_full": "1inch - Smart Contracts",
    "home_url": "https://1inch.com/"
@@ -1990,6 +2035,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/benqi/",
    "repo_full": "BENQI",
    "home_url": "https://benqi.fi/"
@@ -2034,6 +2080,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ankr/",
    "repo_full": "Ankr",
    "home_url": null
@@ -2077,6 +2124,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/defisaver/",
    "repo_full": "DeFi Saver",
    "home_url": "https://defisaver.com/"
@@ -2121,6 +2169,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/zksyncera/",
    "repo_full": "ZKsync Era",
    "home_url": null
@@ -2165,6 +2214,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/derive-v3/",
    "repo_full": "Derive v3",
    "home_url": "https://derive.xyz"
@@ -2208,6 +2258,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ssvnetwork/",
    "repo_full": "SSV Network",
    "home_url": "https://ssv.network"
@@ -2252,6 +2303,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ens/",
    "repo_full": "ENS",
    "home_url": "https://ens.domains"
@@ -2295,6 +2347,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/zama/",
    "repo_full": "Zama",
    "home_url": "https://www.zama.org/"
@@ -2338,6 +2391,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/polygon/",
    "repo_full": "Polygon",
    "home_url": "https://polygon.technology"
@@ -2383,6 +2437,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/stacks/",
    "repo_full": "Stacks",
    "home_url": "https://stacks.co"
@@ -2426,6 +2481,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/avail/",
    "repo_full": "Avail",
    "home_url": "https://www.availproject.org/"
@@ -2469,6 +2525,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/marinade/",
    "repo_full": "Marinade",
    "home_url": null
@@ -2514,6 +2571,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/royco/",
    "repo_full": "Royco",
    "home_url": "https://dawn.royco.org/"
@@ -2559,6 +2617,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/sbtc/",
    "repo_full": "sBTC",
    "home_url": "https://www.stacks.co/sbtc"
@@ -2607,6 +2666,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/parallel/",
    "repo_full": "Parallel",
    "home_url": "https://parallel.best/"
@@ -2650,6 +2710,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/strata/",
    "repo_full": "Strata",
    "home_url": "https://strata.markets"
@@ -2693,6 +2754,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/hydration/",
    "repo_full": "Hydration",
    "home_url": null
@@ -2736,6 +2798,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/debridge/",
    "repo_full": "deBridge",
    "home_url": null
@@ -2779,6 +2842,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/yearnfinance/",
    "repo_full": "Yearn Finance",
    "home_url": "https://yearn.fi/"
@@ -2822,6 +2886,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/sushiswap/",
    "repo_full": "SushiSwap",
    "home_url": null
@@ -2865,6 +2930,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/beets/",
    "repo_full": "Beets",
    "home_url": null
@@ -2909,6 +2975,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/celer/",
    "repo_full": "Celer",
    "home_url": null
@@ -2950,6 +3017,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/aster/",
    "repo_full": "Aster",
    "home_url": "https://www.asterdex.com/en"
@@ -2991,6 +3059,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/rootstocklabs/",
    "repo_full": "RootstockLabs",
    "home_url": "https://www.rootstocklabs.com/"
@@ -3034,6 +3103,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/enzymefinance/",
    "repo_full": "Enzyme Blue",
    "home_url": null
@@ -3077,6 +3147,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/enzyme-onyx/",
    "repo_full": "Enzyme Onyx",
    "home_url": null
@@ -3122,6 +3193,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ostium/",
    "repo_full": "Ostium",
    "home_url": "https://www.ostium.com/"
@@ -3163,6 +3235,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/rysk-finance/",
    "repo_full": "Rysk Finance",
    "home_url": "https://rysk.finance"
@@ -3206,6 +3279,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/alchemix-1/",
    "repo_full": "Alchemix",
    "home_url": "https://alchemix.fi/"
@@ -3249,6 +3323,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/rocketpool/",
    "repo_full": "Rocket Pool",
    "home_url": "https://rocketpool.net"
@@ -3292,6 +3367,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/gearbox/",
    "repo_full": "Gearbox",
    "home_url": null
@@ -3333,6 +3409,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/pythnetwork/",
    "repo_full": "Pyth Network",
    "home_url": null
@@ -3376,6 +3453,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/gmtrade/",
    "repo_full": "GMTrade",
    "home_url": "https://gmtrade.xyz"
@@ -3419,6 +3497,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/granite-protocol/",
    "repo_full": "Granite Protocol",
    "home_url": "https://www.granite.world/"
@@ -3460,6 +3539,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/fbtc/",
    "repo_full": "FBTC",
    "home_url": "https://fbtc.com/"
@@ -3503,6 +3583,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/symbiosis/",
    "repo_full": "Symbiosis",
    "home_url": null
@@ -3544,6 +3625,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/hermetica/",
    "repo_full": "Hermetica",
    "home_url": "https://hermetica.fi/"
@@ -3585,6 +3667,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/zksync-os/",
    "repo_full": "ZKsync OS",
    "home_url": "https://zksync.io"
@@ -3629,6 +3712,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/synthetix/",
    "repo_full": "Synthetix",
    "home_url": "https://synthetix.io"
@@ -3672,6 +3756,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/arkadiko/",
    "repo_full": "Arkadiko",
    "home_url": null
@@ -3716,6 +3801,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/thresholdnetwork/",
    "repo_full": "Threshold Network",
    "home_url": "https://www.threshold.network"
@@ -3759,6 +3845,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/intuition/",
    "repo_full": "Intuition",
    "home_url": "https://intuition.systems"
@@ -3802,6 +3889,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/onre/",
    "repo_full": "OnRe",
    "home_url": "https://onre.finance"
@@ -3845,6 +3933,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/silofinance-v2/",
    "repo_full": "Silo Finance (v2 & v3)",
    "home_url": "https://www.silo.finance/"
@@ -3886,6 +3975,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/variational/",
    "repo_full": "Variational",
    "home_url": "https://www.variational.io/"
@@ -3929,6 +4019,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/folksfinance/",
    "repo_full": "Folks Finance",
    "home_url": "https://folks.finance/"
@@ -3974,6 +4065,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/berachain/",
    "repo_full": "Berachain",
    "home_url": "https://www.berachain.com"
@@ -4015,6 +4107,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-aqua/",
    "repo_full": "1inch - Aqua",
    "home_url": "https://1inch.com/"
@@ -4056,6 +4149,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-wallet/",
    "repo_full": "1inch - Wallet",
    "home_url": null
@@ -4097,6 +4191,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-business/",
    "repo_full": "1inch - Business",
    "home_url": "https://1inch.com/"
@@ -4140,6 +4235,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/zest-protocol-v2/",
    "repo_full": "Zest Protocol V2",
    "home_url": null
@@ -4184,6 +4280,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/harvest/",
    "repo_full": "Harvest Finance",
    "home_url": null
@@ -4227,6 +4324,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/extrafinance/",
    "repo_full": "Extra Finance",
    "home_url": null
@@ -4270,6 +4368,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/stackingdao/",
    "repo_full": "StackingDAO",
    "home_url": null
@@ -4311,6 +4410,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/katana/",
    "repo_full": "Katana",
    "home_url": "https://katana.network/"
@@ -4354,6 +4454,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/beefyfinance/",
    "repo_full": "Beefy Finance",
    "home_url": null
@@ -4395,6 +4496,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/velvetcapital/",
    "repo_full": "Velvet Capital",
    "home_url": null
@@ -4436,6 +4538,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/kelp-dao/",
    "repo_full": "Kelp DAO",
    "home_url": null
@@ -4480,6 +4583,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/filecoin/",
    "repo_full": "Filecoin",
    "home_url": "https://filecoin.io"
@@ -4523,6 +4627,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/twyne/",
    "repo_full": "Twyne",
    "home_url": "https://twyne.xyz/"
@@ -4569,6 +4674,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/thegraph/",
    "repo_full": "The Graph",
    "home_url": "https://thegraph.com/"
@@ -4612,6 +4718,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/gamma/",
    "repo_full": "Gamma",
    "home_url": null
@@ -4655,6 +4762,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ichi/",
    "repo_full": "Ichi",
    "home_url": null
@@ -4696,6 +4804,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/hashflow/",
    "repo_full": "Hashflow",
    "home_url": null
@@ -4743,6 +4852,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/cosmos/",
    "repo_full": "Cosmos",
    "home_url": "https://cosmos.network/"
@@ -4786,6 +4896,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/immunefi/",
    "repo_full": "Immunefi",
    "home_url": null
@@ -4829,6 +4940,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/obyte/",
    "repo_full": "Obyte",
    "home_url": "https://obyte.org"
@@ -4872,6 +4984,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/justlenddao/",
    "repo_full": "JustLend DAO",
    "home_url": "https://justlend.org"
@@ -4915,6 +5028,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/dhedge/",
    "repo_full": "dHEDGE",
    "home_url": "https://dhedge.org/"
@@ -4956,6 +5070,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-web/",
    "repo_full": "1inch - Web",
    "home_url": "https://1inch.com/"
@@ -4999,6 +5114,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/pareto/",
    "repo_full": "Pareto Credit",
    "home_url": "https://pareto.credit/"
@@ -5044,6 +5160,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/dawn/",
    "repo_full": "DAWN USD.infra Vault",
    "home_url": "https://app.infrastructure.finance/"
@@ -5087,6 +5204,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/gammaswap/",
    "repo_full": "GammaSwap",
    "home_url": null
@@ -5131,6 +5249,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/livepeer/",
    "repo_full": "Livepeer",
    "home_url": "https://livepeer.org"
@@ -5172,6 +5291,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/avalanche/",
    "repo_full": "Ava Labs Avalanche",
    "home_url": "https://www.avalabs.org/"
@@ -5213,6 +5333,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/hedera/",
    "repo_full": "Hedera",
    "home_url": "https://hedera.com/"
@@ -5254,6 +5375,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/aleo/",
    "repo_full": "Aleo",
    "home_url": "https://aleo.org/"
@@ -5297,6 +5419,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/serai/",
    "repo_full": "Serai",
    "home_url": "https://serai.exchange"
@@ -5338,6 +5461,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/openzeppelin-stellar/",
    "repo_full": "OpenZeppelin on Stellar",
    "home_url": null
@@ -5381,6 +5505,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/antefinance/",
    "repo_full": "Ante Finance",
    "home_url": null
@@ -5424,6 +5549,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/openzeppelin/",
    "repo_full": "OpenZeppelin",
    "home_url": null
@@ -5465,6 +5591,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-aqua-improvement/",
    "repo_full": "1inch - Aqua Improvement",
    "home_url": "https://1inch.com/"
@@ -5508,6 +5635,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/nexusmutual/",
    "repo_full": "Nexus Mutual",
    "home_url": null
@@ -5549,6 +5677,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/hibachi/",
    "repo_full": "Hibachi",
    "home_url": null
@@ -5593,6 +5722,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/trufin/",
    "repo_full": "TruYields",
    "home_url": "https://truyields.com"
@@ -5634,6 +5764,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/1inch-infrastructure/",
    "repo_full": "1inch - Infrastructure",
    "home_url": "https://1inch.com/"
@@ -5678,6 +5809,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/sp1/",
    "repo_full": "SP1",
    "home_url": "https://docs.succinct.xyz/docs/sp1/introduction"
@@ -5719,6 +5851,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/velvet-capital-v2/",
    "repo_full": "Velvet Capital V2",
    "home_url": null
@@ -5760,6 +5893,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/yo-protocol/",
    "repo_full": "YO Protocol",
    "home_url": null
@@ -5805,6 +5939,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/horizen/",
    "repo_full": "Horizen",
    "home_url": "https://horizen.io"
@@ -5846,6 +5981,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/berachain-webapps/",
    "repo_full": "Berachain (Web/Apps)",
    "home_url": null
@@ -5891,6 +6027,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/moneyonchain/",
    "repo_full": "Money on Chain / RIF on Chain",
    "home_url": "https://moneyonchain.com"
@@ -5932,6 +6069,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/edgex/",
    "repo_full": "edgeX",
    "home_url": "https://www.edgex.exchange/"
@@ -5975,6 +6113,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/charm/",
    "repo_full": "Charm",
    "home_url": null
@@ -6018,6 +6157,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/autonolas/",
    "repo_full": "Autonolas",
    "home_url": "https://olas.network"
@@ -6061,6 +6201,7 @@
    "verified_payer": false,
    "kyc": true,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/leather/",
    "repo_full": "Leather",
    "home_url": "https://leather.io/"
@@ -6102,6 +6243,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/blockpinetwork/",
    "repo_full": "BlockPI Network",
    "home_url": null
@@ -6145,6 +6287,7 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/mtpelerin/",
    "repo_full": "Mt Pelerin",
    "home_url": "https://www.mtpelerin.com/"
@@ -6188,16 +6331,17 @@
    "verified_payer": false,
    "kyc": false,
    "first_seen": null,
+   "start_role_denied": false,
    "url": "https://immunefi.com/bug-bounty/ipor/",
    "repo_full": "IPOR",
    "home_url": null
   }
  ],
- "generated_at": "2026-12-19T10:51:20+00:00",
- "count": 92,
- "total_usd": 51849.5,
+ "generated_at": "2026-12-19T15:26:05+00:00",
+ "count": 91,
+ "total_usd": 51549.5,
  "by_source": {
-  "title": 5,
+  "title": 4,
   "labeled": 2,
   "algora": 8,
   "superteam": 3,
@@ -6212,7 +6356,6 @@
   "Rust": 3,
   "C": 2,
   "Swift": 2,
-  "C++": 1,
   "Vue": 1
  },
  "bounties": [
@@ -6233,7 +6376,7 @@
    "labels": [],
    "language": "Python",
    "languages": [],
-   "stars": 561,
+   "stars": 562,
    "state": "OPEN",
    "archived": false,
    "created_at": "2026-12-18T16:21:46Z",
@@ -6251,6 +6394,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-12-18",
+   "start_role_denied": false,
    "url": "https://github.com/sybil-solutions/local-ai-registry/issues/739",
    "repo_full": "sybil-solutions/local-ai-registry",
    "home_url": "https://github.com/sybil-solutions/local-ai-registry"
@@ -6272,7 +6416,7 @@
    "labels": [],
    "language": "Python",
    "languages": [],
-   "stars": 561,
+   "stars": 562,
    "state": "OPEN",
    "archived": false,
    "created_at": "2026-12-18T12:03:47Z",
@@ -6290,6 +6434,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-12-18",
+   "start_role_denied": false,
    "url": "https://github.com/sybil-solutions/local-ai-registry/issues/736",
    "repo_full": "sybil-solutions/local-ai-registry",
    "home_url": "https://github.com/sybil-solutions/local-ai-registry"
@@ -6331,6 +6476,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-12-17",
+   "start_role_denied": false,
    "url": "https://github.com/flowdriveai/flowpilot/issues/46",
    "repo_full": "flowdriveai/flowpilot",
    "home_url": "https://github.com/flowdriveai/flowpilot"
@@ -6370,6 +6516,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-12-13",
+   "start_role_denied": false,
    "url": "https://github.com/eliza-research/thenetwork/issues/3188",
    "repo_full": "eliza-research/thenetwork",
    "home_url": "https://github.com/eliza-research/thenetwork"
@@ -6397,8 +6544,8 @@
    "state": "OPEN",
    "archived": false,
    "created_at": "2023-06-07T09:16:21Z",
-   "updated_at": "2026-12-09T14:49:58Z",
-   "comments": 19,
+   "updated_at": "2026-12-19T14:20:15Z",
+   "comments": 20,
    "attempts": 3,
    "claims": 0,
    "open_prs": 1,
@@ -6411,6 +6558,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-12-09",
+   "start_role_denied": false,
    "url": "https://github.com/getdozer/dozer/issues/1631",
    "repo_full": "getdozer/dozer",
    "home_url": "https://github.com/getdozer/dozer"
@@ -6423,7 +6571,7 @@
    "link": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/",
    "owner_url": "https://superteam.fun/earn/s/superteamvn/",
    "deadline": "2027-01-19T16:59:59.000Z",
-   "submissions": 119,
+   "submissions": 120,
    "title": "Build Station: Winter Challenge | Race Updates",
    "amount_usd": 1000.0,
    "sources": [
@@ -6439,7 +6587,7 @@
    "archived": false,
    "created_at": null,
    "updated_at": null,
-   "comments": 20,
+   "comments": 21,
    "attempts": 0,
    "claims": 0,
    "open_prs": 0,
@@ -6452,6 +6600,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-12-08",
+   "start_role_denied": false,
    "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/",
    "repo_full": "Superteam Vietnam",
    "home_url": "https://superteam.fun/earn/s/superteamvn/"
@@ -6483,7 +6632,7 @@
    "created_at": "2025-01-24T13:29:08Z",
    "updated_at": "2026-12-16T20:57:14Z",
    "comments": 45,
-   "attempts": 0,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -6495,50 +6644,10 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-12-07",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74",
    "repo_full": "ubiquity-os-marketplace/text-vector-embeddings",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings"
-  },
-  {
-   "owner": "OrcaSlicer",
-   "repo": "OrcaSlicer",
-   "number": 17866,
-   "kind": "issue",
-   "link": null,
-   "owner_url": null,
-   "deadline": null,
-   "submissions": 0,
-   "title": "Global non-interference travel option [$300 Bounty]",
-   "amount_usd": 300.0,
-   "sources": [
-    "title"
-   ],
-   "labels": [
-    "enhancement"
-   ],
-   "language": "C++",
-   "languages": [],
-   "stars": 16960,
-   "state": "OPEN",
-   "archived": false,
-   "created_at": "2026-11-24T23:48:52Z",
-   "updated_at": "2026-12-17T18:21:26Z",
-   "comments": 32,
-   "attempts": 0,
-   "claims": 0,
-   "open_prs": 5,
-   "assignees": [],
-   "older": false,
-   "crowded": false,
-   "locked": false,
-   "payout": "maintainer",
-   "paid_before": 0,
-   "verified_payer": false,
-   "kyc": null,
-   "first_seen": "2026-11-25",
-   "url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/17866",
-   "repo_full": "OrcaSlicer/OrcaSlicer",
-   "home_url": "https://github.com/OrcaSlicer/OrcaSlicer"
   },
   {
    "owner": "sybil-solutions",
@@ -6557,7 +6666,7 @@
    "labels": [],
    "language": "Python",
    "languages": [],
-   "stars": 561,
+   "stars": 562,
    "state": "OPEN",
    "archived": false,
    "created_at": "2026-10-28T18:46:47Z",
@@ -6575,6 +6684,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-24",
+   "start_role_denied": false,
    "url": "https://github.com/sybil-solutions/local-ai-registry/issues/370",
    "repo_full": "sybil-solutions/local-ai-registry",
    "home_url": "https://github.com/sybil-solutions/local-ai-registry"
@@ -6606,7 +6716,7 @@
    "created_at": "2026-10-02T19:22:12Z",
    "updated_at": "2026-12-15T08:09:43Z",
    "comments": 30,
-   "attempts": 3,
+   "attempts": 5,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -6618,6 +6728,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-17",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/stake.ubq.fi/issues/44",
    "repo_full": "ubiquity/stake.ubq.fi",
    "home_url": "https://github.com/ubiquity/stake.ubq.fi"
@@ -6643,7 +6754,7 @@
    ],
    "language": "Python",
    "languages": [],
-   "stars": 561,
+   "stars": 562,
    "state": "OPEN",
    "archived": false,
    "created_at": "2026-10-12T13:07:25Z",
@@ -6661,6 +6772,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sybil-solutions/local-ai-registry/issues/219",
    "repo_full": "sybil-solutions/local-ai-registry",
    "home_url": "https://github.com/sybil-solutions/local-ai-registry"
@@ -6692,7 +6804,7 @@
    "created_at": "2026-10-02T19:22:14Z",
    "updated_at": "2026-12-19T07:37:46Z",
    "comments": 34,
-   "attempts": 0,
+   "attempts": 6,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -6704,6 +6816,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/ts-template/issues/106",
    "repo_full": "ubiquity/ts-template",
    "home_url": "https://github.com/ubiquity/ts-template"
@@ -6735,7 +6848,7 @@
    "created_at": "2026-09-22T16:02:56Z",
    "updated_at": "2026-12-18T01:10:21Z",
    "comments": 55,
-   "attempts": 0,
+   "attempts": 2,
    "claims": 0,
    "open_prs": 4,
    "assignees": [],
@@ -6747,52 +6860,10 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/uusd.ubq.fi/issues/92",
    "repo_full": "ubiquity/uusd.ubq.fi",
    "home_url": "https://github.com/ubiquity/uusd.ubq.fi"
-  },
-  {
-   "owner": "ubiquity",
-   "repo": "ubq.fi-router",
-   "number": 37,
-   "kind": "issue",
-   "link": null,
-   "owner_url": null,
-   "deadline": null,
-   "submissions": 0,
-   "title": "Honor no-transform and strip modern digest headers when rewriting HTML",
-   "amount_usd": 75.0,
-   "sources": [
-    "devpool"
-   ],
-   "labels": [
-    "Price: 75 USD",
-    "Priority: 2 (Medium)",
-    "Time: <1 Hour"
-   ],
-   "language": "TypeScript",
-   "languages": [],
-   "stars": 1,
-   "state": "OPEN",
-   "archived": false,
-   "created_at": "2026-09-22T16:02:56Z",
-   "updated_at": "2026-12-18T16:26:13Z",
-   "comments": 35,
-   "attempts": 0,
-   "claims": 0,
-   "open_prs": 3,
-   "assignees": [],
-   "older": false,
-   "crowded": false,
-   "locked": false,
-   "payout": "crypto",
-   "paid_before": 4,
-   "verified_payer": true,
-   "kyc": null,
-   "first_seen": "2026-11-12",
-   "url": "https://github.com/ubiquity/ubq.fi-router/issues/37",
-   "repo_full": "ubiquity/ubq.fi-router",
-   "home_url": "https://github.com/ubiquity/ubq.fi-router"
   },
   {
    "owner": "ubiquity",
@@ -6821,7 +6892,7 @@
    "created_at": "2026-09-22T16:02:56Z",
    "updated_at": "2026-12-16T03:58:03Z",
    "comments": 14,
-   "attempts": 1,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -6833,9 +6904,54 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/.github/issues/137",
    "repo_full": "ubiquity/.github",
    "home_url": "https://github.com/ubiquity/.github"
+  },
+  {
+   "owner": "ubiquity",
+   "repo": "ubq.fi-router",
+   "number": 37,
+   "kind": "issue",
+   "link": null,
+   "owner_url": null,
+   "deadline": null,
+   "submissions": 0,
+   "title": "Honor no-transform and strip modern digest headers when rewriting HTML",
+   "amount_usd": 75.0,
+   "sources": [
+    "devpool"
+   ],
+   "labels": [
+    "Price: 75 USD",
+    "Priority: 2 (Medium)",
+    "Time: <1 Hour"
+   ],
+   "language": "TypeScript",
+   "languages": [],
+   "stars": 1,
+   "state": "OPEN",
+   "archived": false,
+   "created_at": "2026-09-22T16:02:56Z",
+   "updated_at": "2026-12-18T16:26:13Z",
+   "comments": 35,
+   "attempts": 7,
+   "claims": 0,
+   "open_prs": 3,
+   "assignees": [],
+   "older": false,
+   "crowded": true,
+   "locked": false,
+   "payout": "crypto",
+   "paid_before": 4,
+   "verified_payer": true,
+   "kyc": null,
+   "first_seen": "2026-11-12",
+   "start_role_denied": true,
+   "url": "https://github.com/ubiquity/ubq.fi-router/issues/37",
+   "repo_full": "ubiquity/ubq.fi-router",
+   "home_url": "https://github.com/ubiquity/ubq.fi-router"
   },
   {
    "owner": "ubiquity-os-marketplace",
@@ -6862,11 +6978,11 @@
    "state": "OPEN",
    "archived": false,
    "created_at": "2026-04-15T11:21:44Z",
-   "updated_at": "2026-12-18T16:26:42Z",
-   "comments": 57,
-   "attempts": 0,
+   "updated_at": "2026-12-19T14:44:04Z",
+   "comments": 59,
+   "attempts": 3,
    "claims": 0,
-   "open_prs": 0,
+   "open_prs": 1,
    "assignees": [],
    "older": false,
    "crowded": false,
@@ -6876,6 +6992,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/daemon-disqualifier/issues/135",
    "repo_full": "ubiquity-os-marketplace/daemon-disqualifier",
    "home_url": "https://github.com/ubiquity-os-marketplace/daemon-disqualifier"
@@ -6907,7 +7024,7 @@
    "created_at": "2026-04-07T19:08:48Z",
    "updated_at": "2026-12-11T21:16:12Z",
    "comments": 58,
-   "attempts": 0,
+   "attempts": 1,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -6919,6 +7036,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/uusd.ubq.fi/issues/47",
    "repo_full": "ubiquity/uusd.ubq.fi",
    "home_url": "https://github.com/ubiquity/uusd.ubq.fi"
@@ -6962,6 +7080,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os/.github/issues/14",
    "repo_full": "ubiquity-os/.github",
    "home_url": "https://github.com/ubiquity-os/.github"
@@ -6993,7 +7112,7 @@
    "created_at": "2025-11-30T17:44:26Z",
    "updated_at": "2026-11-19T15:21:27Z",
    "comments": 19,
-   "attempts": 1,
+   "attempts": 2,
    "claims": 0,
    "open_prs": 2,
    "assignees": [],
@@ -7005,6 +7124,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os/.github/issues/12",
    "repo_full": "ubiquity-os/.github",
    "home_url": "https://github.com/ubiquity-os/.github"
@@ -7036,7 +7156,7 @@
    "created_at": "2025-10-16T10:59:04Z",
    "updated_at": "2026-12-14T06:50:17Z",
    "comments": 7,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7048,6 +7168,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/plugins-wishlist/issues/78",
    "repo_full": "ubiquity-os/plugins-wishlist",
    "home_url": "https://github.com/ubiquity-os/plugins-wishlist"
@@ -7079,7 +7200,7 @@
    "created_at": "2025-10-01T13:17:38Z",
    "updated_at": "2026-12-17T10:10:13Z",
    "comments": 26,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -7091,6 +7212,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity/stake.ubq.fi/issues/8",
    "repo_full": "ubiquity/stake.ubq.fi",
    "home_url": "https://github.com/ubiquity/stake.ubq.fi"
@@ -7122,7 +7244,7 @@
    "created_at": "2025-10-01T13:17:37Z",
    "updated_at": "2026-12-18T01:08:00Z",
    "comments": 25,
-   "attempts": 0,
+   "attempts": 6,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -7134,6 +7256,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/stake.ubq.fi/issues/7",
    "repo_full": "ubiquity/stake.ubq.fi",
    "home_url": "https://github.com/ubiquity/stake.ubq.fi"
@@ -7177,6 +7300,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os/plugins-wishlist/issues/76",
    "repo_full": "ubiquity-os/plugins-wishlist",
    "home_url": "https://github.com/ubiquity-os/plugins-wishlist"
@@ -7208,7 +7332,7 @@
    "created_at": "2025-09-06T06:34:09Z",
    "updated_at": "2026-12-07T18:56:01Z",
    "comments": 43,
-   "attempts": 0,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7220,6 +7344,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/pay.ubq.fi/issues/433",
    "repo_full": "ubiquity/pay.ubq.fi",
    "home_url": "https://github.com/ubiquity/pay.ubq.fi"
@@ -7251,7 +7376,7 @@
    "created_at": "2025-09-05T16:43:18Z",
    "updated_at": "2026-11-19T15:20:09Z",
    "comments": 12,
-   "attempts": 1,
+   "attempts": 5,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7263,6 +7388,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/command-demo/issues/15",
    "repo_full": "ubiquity-os/command-demo",
    "home_url": "https://github.com/ubiquity-os/command-demo"
@@ -7294,18 +7420,19 @@
    "created_at": "2025-08-27T14:59:37Z",
    "updated_at": "2026-10-25T06:24:24Z",
    "comments": 21,
-   "attempts": 1,
+   "attempts": 11,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
    "older": false,
-   "crowded": false,
+   "crowded": true,
    "locked": false,
    "payout": "crypto",
    "paid_before": 35,
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/devpool-directory/devpool-directory-tasks/issues/63",
    "repo_full": "devpool-directory/devpool-directory-tasks",
    "home_url": "https://github.com/devpool-directory/devpool-directory-tasks"
@@ -7337,7 +7464,7 @@
    "created_at": "2025-08-24T07:50:50Z",
    "updated_at": "2026-12-14T06:49:14Z",
    "comments": 34,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7349,6 +7476,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/111",
    "repo_full": "ubiquity-os-marketplace/text-vector-embeddings",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings"
@@ -7392,6 +7520,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/arbitrage-bot/issues/7",
    "repo_full": "ubiquity/arbitrage-bot",
    "home_url": "https://github.com/ubiquity/arbitrage-bot"
@@ -7435,6 +7564,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/ubiquity-dollar/issues/997",
    "repo_full": "ubiquity/ubiquity-dollar",
    "home_url": "https://github.com/ubiquity/ubiquity-dollar"
@@ -7466,7 +7596,7 @@
    "created_at": "2025-07-13T18:42:55Z",
    "updated_at": "2026-11-19T15:17:35Z",
    "comments": 22,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7478,6 +7608,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385",
    "repo_full": "ubiquity-os-marketplace/text-conversation-rewards",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards"
@@ -7509,18 +7640,19 @@
    "created_at": "2025-04-11T12:56:06Z",
    "updated_at": "2026-11-19T15:21:28Z",
    "comments": 76,
-   "attempts": 0,
+   "attempts": 10,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
    "older": false,
-   "crowded": false,
+   "crowded": true,
    "locked": false,
    "payout": "crypto",
    "paid_before": 70,
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/340",
    "repo_full": "ubiquity-os-marketplace/text-conversation-rewards",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards"
@@ -7552,7 +7684,7 @@
    "created_at": "2025-03-27T14:31:09Z",
    "updated_at": "2026-11-19T15:18:55Z",
    "comments": 38,
-   "attempts": 0,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7564,52 +7696,10 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330",
    "repo_full": "ubiquity-os-marketplace/text-conversation-rewards",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards"
-  },
-  {
-   "owner": "ubiquity-os-marketplace",
-   "repo": "text-vector-embeddings",
-   "number": 94,
-   "kind": "issue",
-   "link": null,
-   "owner_url": null,
-   "deadline": null,
-   "submissions": 0,
-   "title": "Multiple Matchmaking Comments",
-   "amount_usd": 75.0,
-   "sources": [
-    "devpool"
-   ],
-   "labels": [
-    "Price: 75 USD",
-    "Priority: 2 (Medium)",
-    "Time: <1 Hour"
-   ],
-   "language": "TypeScript",
-   "languages": [],
-   "stars": 0,
-   "state": "OPEN",
-   "archived": false,
-   "created_at": "2025-03-20T14:16:28Z",
-   "updated_at": "2026-12-16T21:12:23Z",
-   "comments": 41,
-   "attempts": 0,
-   "claims": 0,
-   "open_prs": 0,
-   "assignees": [],
-   "older": false,
-   "crowded": false,
-   "locked": false,
-   "payout": "crypto",
-   "paid_before": 30,
-   "verified_payer": true,
-   "kyc": null,
-   "first_seen": "2026-11-12",
-   "url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/94",
-   "repo_full": "ubiquity-os-marketplace/text-vector-embeddings",
-   "home_url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings"
   },
   {
    "owner": "ubiquity-os",
@@ -7638,7 +7728,7 @@
    "created_at": "2025-03-14T14:28:17Z",
    "updated_at": "2026-11-23T16:49:12Z",
    "comments": 33,
-   "attempts": 0,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -7650,6 +7740,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/43",
    "repo_full": "ubiquity-os/ubiquity-os-plugin-installer",
    "home_url": "https://github.com/ubiquity-os/ubiquity-os-plugin-installer"
@@ -7681,7 +7772,7 @@
    "created_at": "2025-03-13T23:11:59Z",
    "updated_at": "2026-12-10T13:25:33Z",
    "comments": 54,
-   "attempts": 0,
+   "attempts": 6,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7693,6 +7784,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/301",
    "repo_full": "ubiquity-os-marketplace/text-conversation-rewards",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards"
@@ -7724,7 +7816,7 @@
    "created_at": "2025-03-11T18:21:36Z",
    "updated_at": "2026-12-10T13:25:40Z",
    "comments": 17,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7736,9 +7828,54 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/ubiquity-os-kernel/issues/261",
    "repo_full": "ubiquity-os/ubiquity-os-kernel",
    "home_url": "https://github.com/ubiquity-os/ubiquity-os-kernel"
+  },
+  {
+   "owner": "ubiquity-os-marketplace",
+   "repo": "text-vector-embeddings",
+   "number": 92,
+   "kind": "issue",
+   "link": null,
+   "owner_url": null,
+   "deadline": null,
+   "submissions": 0,
+   "title": "March 2025 Adjustments",
+   "amount_usd": 75.0,
+   "sources": [
+    "devpool"
+   ],
+   "labels": [
+    "Price: 75 USD",
+    "Priority: 1 (Normal)",
+    "Time: <2 Hours"
+   ],
+   "language": "TypeScript",
+   "languages": [],
+   "stars": 0,
+   "state": "OPEN",
+   "archived": false,
+   "created_at": "2025-03-07T04:25:19Z",
+   "updated_at": "2026-11-14T17:12:05Z",
+   "comments": 21,
+   "attempts": 0,
+   "claims": 0,
+   "open_prs": 0,
+   "assignees": [],
+   "older": false,
+   "crowded": false,
+   "locked": false,
+   "payout": "crypto",
+   "paid_before": 30,
+   "verified_payer": true,
+   "kyc": null,
+   "first_seen": "2026-11-12",
+   "start_role_denied": true,
+   "url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/92",
+   "repo_full": "ubiquity-os-marketplace/text-vector-embeddings",
+   "home_url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings"
   },
   {
    "owner": "ubiquity",
@@ -7767,7 +7904,7 @@
    "created_at": "2025-03-06T02:27:29Z",
    "updated_at": "2026-12-15T01:16:46Z",
    "comments": 8,
-   "attempts": 0,
+   "attempts": 2,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7779,6 +7916,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/.github/issues/124",
    "repo_full": "ubiquity/.github",
    "home_url": "https://github.com/ubiquity/.github"
@@ -7810,7 +7948,7 @@
    "created_at": "2025-03-05T19:20:08Z",
    "updated_at": "2026-12-10T13:26:28Z",
    "comments": 24,
-   "attempts": 0,
+   "attempts": 1,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7822,6 +7960,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity/.github/issues/123",
    "repo_full": "ubiquity/.github",
    "home_url": "https://github.com/ubiquity/.github"
@@ -7853,7 +7992,7 @@
    "created_at": "2025-02-13T15:56:56Z",
    "updated_at": "2026-11-26T06:54:04Z",
    "comments": 12,
-   "attempts": 1,
+   "attempts": 2,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -7865,6 +8004,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ondecentral/Lucia-SDK-Experimental/issues/17",
    "repo_full": "ondecentral/Lucia-SDK-Experimental",
    "home_url": "https://github.com/ondecentral/Lucia-SDK-Experimental"
@@ -7896,7 +8036,7 @@
    "created_at": "2025-02-06T09:21:25Z",
    "updated_at": "2026-12-10T08:03:36Z",
    "comments": 46,
-   "attempts": 0,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7908,6 +8048,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/260",
    "repo_full": "ubiquity-os-marketplace/text-conversation-rewards",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-conversation-rewards"
@@ -7951,6 +8092,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity/ubiquity-dollar/issues/984",
    "repo_full": "ubiquity/ubiquity-dollar",
    "home_url": "https://github.com/ubiquity/ubiquity-dollar"
@@ -7982,7 +8124,7 @@
    "created_at": "2024-12-18T07:32:46Z",
    "updated_at": "2026-12-16T21:37:16Z",
    "comments": 19,
-   "attempts": 0,
+   "attempts": 2,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -7994,6 +8136,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/39",
    "repo_full": "ubiquity-os/ubiquity-os-plugin-installer",
    "home_url": "https://github.com/ubiquity-os/ubiquity-os-plugin-installer"
@@ -8025,7 +8168,7 @@
    "created_at": "2024-12-13T08:21:37Z",
    "updated_at": "2026-12-03T15:32:15Z",
    "comments": 71,
-   "attempts": 0,
+   "attempts": 6,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8037,6 +8180,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os-marketplace/command-start-stop/issues/106",
    "repo_full": "ubiquity-os-marketplace/command-start-stop",
    "home_url": "https://github.com/ubiquity-os-marketplace/command-start-stop"
@@ -8068,7 +8212,7 @@
    "created_at": "2024-12-04T08:05:24Z",
    "updated_at": "2026-12-16T20:32:29Z",
    "comments": 37,
-   "attempts": 0,
+   "attempts": 6,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8080,6 +8224,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55",
    "repo_full": "ubiquity-os-marketplace/text-vector-embeddings",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings"
@@ -8111,7 +8256,7 @@
    "created_at": "2024-09-30T11:54:52Z",
    "updated_at": "2026-12-16T20:49:00Z",
    "comments": 68,
-   "attempts": 0,
+   "attempts": 4,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8123,6 +8268,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/23",
    "repo_full": "ubiquity-os-marketplace/text-vector-embeddings",
    "home_url": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings"
@@ -8154,7 +8300,7 @@
    "created_at": "2024-09-25T13:21:54Z",
    "updated_at": "2026-08-08T04:42:08Z",
    "comments": 4,
-   "attempts": 0,
+   "attempts": 1,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8166,6 +8312,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/plugins-wishlist/issues/48",
    "repo_full": "ubiquity-os/plugins-wishlist",
    "home_url": "https://github.com/ubiquity-os/plugins-wishlist"
@@ -8197,7 +8344,7 @@
    "created_at": "2024-09-25T13:17:23Z",
    "updated_at": "2026-05-22T22:07:47Z",
    "comments": 8,
-   "attempts": 0,
+   "attempts": 1,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8209,6 +8356,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": true,
    "url": "https://github.com/ubiquity-os/plugins-wishlist/issues/47",
    "repo_full": "ubiquity-os/plugins-wishlist",
    "home_url": "https://github.com/ubiquity-os/plugins-wishlist"
@@ -8240,7 +8388,7 @@
    "created_at": "2024-09-11T21:02:06Z",
    "updated_at": "2026-10-27T20:40:37Z",
    "comments": 82,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -8252,6 +8400,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity/arbitrage-bot/issues/3",
    "repo_full": "ubiquity/arbitrage-bot",
    "home_url": "https://github.com/ubiquity/arbitrage-bot"
@@ -8283,7 +8432,7 @@
    "created_at": "2024-07-16T02:47:23Z",
    "updated_at": "2026-12-10T07:57:49Z",
    "comments": 38,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8295,6 +8444,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/plugin-template/issues/13",
    "repo_full": "ubiquity-os/plugin-template",
    "home_url": "https://github.com/ubiquity-os/plugin-template"
@@ -8326,7 +8476,7 @@
    "created_at": "2024-06-28T13:53:28Z",
    "updated_at": "2026-11-15T20:38:43Z",
    "comments": 56,
-   "attempts": 0,
+   "attempts": 1,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8338,6 +8488,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/plugins-wishlist/issues/26",
    "repo_full": "ubiquity-os/plugins-wishlist",
    "home_url": "https://github.com/ubiquity-os/plugins-wishlist"
@@ -8369,7 +8520,7 @@
    "created_at": "2024-05-08T07:20:20Z",
    "updated_at": "2026-11-29T21:22:51Z",
    "comments": 37,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 1,
    "assignees": [],
@@ -8381,6 +8532,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity/ubiquity-dollar/issues/937",
    "repo_full": "ubiquity/ubiquity-dollar",
    "home_url": "https://github.com/ubiquity/ubiquity-dollar"
@@ -8412,7 +8564,7 @@
    "created_at": "2024-04-16T13:16:42Z",
    "updated_at": "2026-12-08T12:10:06Z",
    "comments": 66,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 3,
    "assignees": [],
@@ -8424,6 +8576,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity/ubiquity-dollar/issues/927",
    "repo_full": "ubiquity/ubiquity-dollar",
    "home_url": "https://github.com/ubiquity/ubiquity-dollar"
@@ -8455,7 +8608,7 @@
    "created_at": "2024-04-04T08:46:21Z",
    "updated_at": "2026-11-09T11:00:10Z",
    "comments": 50,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 0,
    "assignees": [],
@@ -8467,6 +8620,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity-os/permit-generation/issues/6",
    "repo_full": "ubiquity-os/permit-generation",
    "home_url": "https://github.com/ubiquity-os/permit-generation"
@@ -8508,6 +8662,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/highlight/highlight/issues/8032",
    "repo_full": "highlight/highlight",
    "home_url": "https://github.com/highlight/highlight"
@@ -8550,6 +8705,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/caley-io/marketing/issues/1",
    "repo_full": "caley-io/marketing",
    "home_url": "https://github.com/caley-io/marketing"
@@ -8592,6 +8748,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/arakoodev/EdgeChains/issues/290",
    "repo_full": "arakoodev/EdgeChains",
    "home_url": "https://github.com/arakoodev/EdgeChains"
@@ -8623,7 +8780,7 @@
    "created_at": "2023-11-14T02:14:38Z",
    "updated_at": "2026-11-29T21:21:25Z",
    "comments": 44,
-   "attempts": 0,
+   "attempts": 3,
    "claims": 0,
    "open_prs": 2,
    "assignees": [],
@@ -8635,6 +8792,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/ubiquity/ubiquity-dollar/issues/831",
    "repo_full": "ubiquity/ubiquity-dollar",
    "home_url": "https://github.com/ubiquity/ubiquity-dollar"
@@ -8678,6 +8836,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/tryabby/abby/issues/68",
    "repo_full": "tryabby/abby",
    "home_url": "https://github.com/tryabby/abby"
@@ -8719,6 +8878,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/getdozer/dozer/issues/1659",
    "repo_full": "getdozer/dozer",
    "home_url": "https://github.com/getdozer/dozer"
@@ -8760,6 +8920,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/getdozer/dozer/issues/1653",
    "repo_full": "getdozer/dozer",
    "home_url": "https://github.com/getdozer/dozer"
@@ -8801,6 +8962,7 @@
    "verified_payer": true,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/speakers-in-tech/conference-data/issues/11",
    "repo_full": "speakers-in-tech/conference-data",
    "home_url": "https://github.com/speakers-in-tech/conference-data"
@@ -8842,6 +9004,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/1kc/razer-macos/issues/628",
    "repo_full": "1kc/razer-macos",
    "home_url": "https://github.com/1kc/razer-macos"
@@ -8883,6 +9046,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/1kc/razer-macos/issues/619",
    "repo_full": "1kc/razer-macos",
    "home_url": "https://github.com/1kc/razer-macos"
@@ -8924,6 +9088,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/rgommezz/react-native-offline/issues/339",
    "repo_full": "rgommezz/react-native-offline",
    "home_url": "https://github.com/rgommezz/react-native-offline"
@@ -8965,6 +9130,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/1kc/razer-macos/issues/452",
    "repo_full": "1kc/razer-macos",
    "home_url": "https://github.com/1kc/razer-macos"
@@ -9006,6 +9172,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/1kc/razer-macos/issues/424",
    "repo_full": "1kc/razer-macos",
    "home_url": "https://github.com/1kc/razer-macos"
@@ -9048,6 +9215,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/1kc/razer-macos/issues/201",
    "repo_full": "1kc/razer-macos",
    "home_url": "https://github.com/1kc/razer-macos"
@@ -9073,7 +9241,7 @@
    ],
    "language": "TypeScript",
    "languages": [],
-   "stars": 5729,
+   "stars": 5728,
    "state": "OPEN",
    "archived": false,
    "created_at": "2020-09-28T14:59:12Z",
@@ -9091,6 +9259,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/vuejs/vetur/issues/2344",
    "repo_full": "vuejs/vetur",
    "home_url": "https://github.com/vuejs/vetur"
@@ -9134,6 +9303,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/SelfhostedPro/selfhosted_templates/issues/132",
    "repo_full": "SelfhostedPro/selfhosted_templates",
    "home_url": "https://github.com/SelfhostedPro/selfhosted_templates"
@@ -9159,7 +9329,7 @@
    ],
    "language": "Python",
    "languages": [],
-   "stars": 362,
+   "stars": 361,
    "state": "OPEN",
    "archived": false,
    "created_at": "2020-05-14T00:09:25Z",
@@ -9177,6 +9347,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/dictation-toolbox/Caster/issues/814",
    "repo_full": "dictation-toolbox/Caster",
    "home_url": "https://github.com/dictation-toolbox/Caster"
@@ -9220,6 +9391,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/denote/issues/3",
    "repo_full": "egoist/denote",
    "home_url": "https://github.com/egoist/denote"
@@ -9261,6 +9433,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/nodegui/react-nodegui/issues/31",
    "repo_full": "nodegui/react-nodegui",
    "home_url": "https://github.com/nodegui/react-nodegui"
@@ -9304,6 +9477,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/effector/effector/issues/161",
    "repo_full": "effector/effector",
    "home_url": "https://github.com/effector/effector"
@@ -9347,6 +9521,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/effector/effector/issues/142",
    "repo_full": "effector/effector",
    "home_url": "https://github.com/effector/effector"
@@ -9390,6 +9565,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/majo/issues/12",
    "repo_full": "egoist/majo",
    "home_url": "https://github.com/egoist/majo"
@@ -9431,6 +9607,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/bili/issues/184",
    "repo_full": "egoist/bili",
    "home_url": "https://github.com/egoist/bili"
@@ -9472,6 +9649,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/bili/issues/183",
    "repo_full": "egoist/bili",
    "home_url": "https://github.com/egoist/bili"
@@ -9514,6 +9692,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/bili/issues/182",
    "repo_full": "egoist/bili",
    "home_url": "https://github.com/egoist/bili"
@@ -9557,6 +9736,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/macos-wallpaper/issues/25",
    "repo_full": "sindresorhus/macos-wallpaper",
    "home_url": "https://github.com/sindresorhus/macos-wallpaper"
@@ -9599,6 +9779,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/Settings/issues/9",
    "repo_full": "sindresorhus/Settings",
    "home_url": "https://github.com/sindresorhus/Settings"
@@ -9641,6 +9822,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/LibVNC/x11vnc/issues/91",
    "repo_full": "LibVNC/x11vnc",
    "home_url": "https://github.com/LibVNC/x11vnc"
@@ -9683,6 +9865,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/vue-content-loader/issues/18",
    "repo_full": "egoist/vue-content-loader",
    "home_url": "https://github.com/egoist/vue-content-loader"
@@ -9726,6 +9909,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/wallpaper/issues/52",
    "repo_full": "sindresorhus/wallpaper",
    "home_url": "https://github.com/sindresorhus/wallpaper"
@@ -9768,6 +9952,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/majo/issues/9",
    "repo_full": "egoist/majo",
    "home_url": "https://github.com/egoist/majo"
@@ -9810,6 +9995,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/awesome-lint/issues/37",
    "repo_full": "sindresorhus/awesome-lint",
    "home_url": "https://github.com/sindresorhus/awesome-lint"
@@ -9851,6 +10037,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/egoist/codepan/issues/63",
    "repo_full": "egoist/codepan",
    "home_url": "https://github.com/egoist/codepan"
@@ -9894,6 +10081,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/fkill/issues/21",
    "repo_full": "sindresorhus/fkill",
    "home_url": "https://github.com/sindresorhus/fkill"
@@ -9937,6 +10125,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/notifier-for-github/issues/132",
    "repo_full": "sindresorhus/notifier-for-github",
    "home_url": "https://github.com/sindresorhus/notifier-for-github"
@@ -9980,6 +10169,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/ps-list/issues/7",
    "repo_full": "sindresorhus/ps-list",
    "home_url": "https://github.com/sindresorhus/ps-list"
@@ -10023,6 +10213,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://github.com/sindresorhus/caprine/issues/103",
    "repo_full": "sindresorhus/caprine",
    "home_url": "https://github.com/sindresorhus/caprine"
@@ -10064,6 +10255,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/",
    "repo_full": "MultiHopper",
    "home_url": "https://superteam.fun/earn/s/multihopper/"
@@ -10105,6 +10297,7 @@
    "verified_payer": false,
    "kyc": null,
    "first_seen": "2026-11-12",
+   "start_role_denied": false,
    "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/",
    "repo_full": "OOBE Protocol",
    "home_url": "https://superteam.fun/earn/s/oobeprotocol/"

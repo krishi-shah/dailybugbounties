@@ -3,28 +3,7 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Sun, 20 Dec 2026 10:54:43 +0000</lastBuildDate>
-<item>
-<title>$20 · NoFxAiOS/nofx · [BOUNTY PROPOSAL] English translation of the community bounty guide for US$20</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1617</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1617</guid>
-<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$50 · sybil-solutions/local-ai-registry · Card support and $50 bounty request for NVIDIA GeForce RTX 2060 SUPER (8 GB)</title>
-<link>https://github.com/sybil-solutions/local-ai-registry/issues/739</link>
-<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/739</guid>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · sybil-solutions/local-ai-registry · Card support and $50 bounty request for NVIDIA RTX 3050 Laptop GPU (4 GB, non-Ti)</title>
-<link>https://github.com/sybil-solutions/local-ai-registry/issues/736</link>
-<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/736</guid>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
+<lastBuildDate>Sun, 20 Dec 2026 20:36:26 +0000</lastBuildDate>
 <item>
 <title>$100 · flowdriveai/flowpilot · BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.</title>
 <link>https://github.com/flowdriveai/flowpilot/issues/46</link>
@@ -54,13 +33,6 @@
 <description>devpool · 4 tries · TypeScript</description>
 </item>
 <item>
-<title>$50 · sybil-solutions/local-ai-registry · Support: NVIDIA GeForce RTX 5060 Laptop GPU 8 GB (Blackwell) + $50 bounty request</title>
-<link>https://github.com/sybil-solutions/local-ai-registry/issues/370</link>
-<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/370</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
 <title>$75 · ubiquity/stake.ubq.fi · Dismiss reverted-receipt toasts when the status clears</title>
 <link>https://github.com/ubiquity/stake.ubq.fi/issues/44</link>
 <guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/44</guid>
@@ -75,6 +47,13 @@
 <description>superteam · 0 tries · </description>
 </item>
 <item>
+<title>$2,600 · QubesOS/qubes-issues · [Contribution] BusKill</title>
+<link>https://github.com/QubesOS/qubes-issues/issues/10567</link>
+<guid isPermaLink="true">https://github.com/QubesOS/qubes-issues/issues/10567</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>labeled · 0 tries · </description>
+</item>
+<item>
 <title>$2,400 · ubiquity/ubiquity-dollar · Add `UUSD` and `UBQ` tokens to popular services</title>
 <link>https://github.com/ubiquity/ubiquity-dollar/issues/984</link>
 <guid isPermaLink="true">https://github.com/ubiquity/ubiquity-dollar/issues/984</guid>
@@ -86,7 +65,7 @@
 <link>https://github.com/microg/GmsCore/issues/2843</link>
 <guid isPermaLink="true">https://github.com/microg/GmsCore/issues/2843</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Java</description>
+<description>labeled · 0 tries · Java</description>
 </item>
 <item>
 <title>$1,800 · ubiquity-os/.github · UbiquityOS Sprint Management Dashboard</title>
@@ -135,7 +114,7 @@
 <link>https://github.com/ubiquity-os/plugins-wishlist/issues/78</link>
 <guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/78</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 3 tries · </description>
+<description>devpool · 4 tries · </description>
 </item>
 <item>
 <title>$600 · ubiquity-os-marketplace/text-conversation-rewards · Specialized Prompts</title>
@@ -351,6 +330,27 @@
 <title>$100 · effector/effector · Perf tests on real devices</title>
 <link>https://github.com/effector/effector/issues/161</link>
 <guid isPermaLink="true">https://github.com/effector/effector/issues/161</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · egoist/majo · Separate the majo instance and middleware context</title>
+<link>https://github.com/egoist/majo/issues/12</link>
+<guid isPermaLink="true">https://github.com/egoist/majo/issues/12</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · egoist/vue-content-loader · Responsive</title>
+<link>https://github.com/egoist/vue-content-loader/issues/18</link>
+<guid isPermaLink="true">https://github.com/egoist/vue-content-loader/issues/18</guid>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+<description>issuehunt · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$100 · egoist/majo · Allow to source for multiple times</title>
+<link>https://github.com/egoist/majo/issues/9</link>
+<guid isPermaLink="true">https://github.com/egoist/majo/issues/9</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>issuehunt · 0 tries · TypeScript</description>
 </item>

@@ -22,11 +22,11 @@ Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opir
 ## Today's top bounties
 
 <!-- FEED:START -->
-**33 open bounties worth $22,580** · 0 new today · 6 with nobody trying yet · updated 2026-12-21 13:07 UTC
+**38 open bounties worth $22,880** · 5 new today · 9 with nobody trying yet · updated 2026-12-21 23:38 UTC
 
-**Sources:** DevPool 29 · Superteam 3 · Label 1  
-**Pays via:** Crypto wallet 32 · Ask maintainer 1 · **✅ Verified payers:** 27  
-**Languages:** TypeScript 22 · Solidity 2 · JavaScript 1
+**Sources:** DevPool 29 · Title 5 · Superteam 3 · Label 1  
+**Pays via:** Crypto wallet 32 · Ask maintainer 6 · **✅ Verified payers:** 27  
+**Languages:** TypeScript 22 · Go 5 · Solidity 2 · JavaScript 1
 
 ### 🆕 Latest bounties
 
@@ -34,7 +34,12 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 136 sub |  | due 29d |
+| **$50** | [\[BOUNTY Proposal\] Prevent unintended CloseAll on invalid/zero box data in dete…](https://github.com/NoFxAiOS/nofx/issues/1669) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,461 | Go | Title · Ask maintainer | 0 | 1 | 0d |
+| **$50** | [\[BOUNTY CLAIM\] Fix stale key cache in CryptoService.initialize and loopback de…](https://github.com/NoFxAiOS/nofx/issues/1666) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,461 | Go | Title · Ask maintainer | 0 |  | 0d |
+| **$100** | [\[BOUNTY\]\[Docs\] Refresh Getting Started (EN + zh-CN): fix broken quick-start …](https://github.com/NoFxAiOS/nofx/issues/1657) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,461 | Go | Title · Ask maintainer | 0 |  | 0d |
+| **$50** | [\[BOUNTY Proposal\] Use final-cycle market price for end-of-data liquidation ($5…](https://github.com/NoFxAiOS/nofx/issues/1655) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,461 | Go | Title · Ask maintainer | 0 |  | 0d |
+| **$50** | [BOUNTY CLAIM\] Fix leap-year candle timestamp crash, UTF-8 CSV encoding, and unc…](https://github.com/NoFxAiOS/nofx/issues/1653) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,461 | Go | Title · Ask maintainer | 0 | 2 | 0d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 142 sub |  | due 29d |
 | **$75** | [Formal Deduplication](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74) · Core-team restriction reported | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 4 | 1 | 1y |
 | **$75** | [Dismiss reverted-receipt toasts when the status clears](https://github.com/ubiquity/stake.ubq.fi/issues/44) · Core-team restriction reported | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 5 |  | 80d |
 | **$18** | [Enable JavaScript inputs in the JSX lint recipe](https://github.com/ubiquity/ts-template/issues/106) · Core-team restriction reported | [ubiquity/ts-template](https://github.com/ubiquity/ts-template) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 6 | 1 | 80d |
@@ -65,22 +70,22 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 | **$50** | [Test ubiquity-os](https://github.com/ondecentral/Lucia-SDK-Experimental/issues/17) | [ondecentral/Lucia-SDK-Experimental](https://github.com/ondecentral/Lucia-SDK-Experimental) | 0 | JavaScript | DevPool · Crypto wallet | 2 | 1 | 1y |
 | **$450** | [Review Incentive Double Check Calculations](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/260) · Core-team restriction reported | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 4 |  | 1y |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
-| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 113 sub |  | due 21d |
-| **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 50 sub |  | due 3d |
+| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 114 sub |  | due 21d |
+| **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 52 sub |  | due 3d |
 
-Plus 51 older bounties on issues opened more than two years ago and 5 crowded ones with 10 or more PRs and attempts already: see [`data/bounties.json`](data/bounties.json).
+Plus 54 older bounties on issues opened more than two years ago and 5 crowded ones with 10 or more PRs and attempts already: see [`data/bounties.json`](data/bounties.json).
 
 ### 💰 Biggest payouts right now
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 113 sub |  | due 21d |
+| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 114 sub |  | due 21d |
 | **$2,600** | [\[Contribution\] BusKill](https://github.com/QubesOS/qubes-issues/issues/10567) | [QubesOS/qubes-issues](https://github.com/QubesOS/qubes-issues) | 625 |  | Label · Ask maintainer | 0 |  | 343d |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
 | **$1,800** | [UbiquityOS Sprint Management Dashboard](https://github.com/ubiquity-os/.github/issues/14) · Core-team restriction reported | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 1 |  | 1y |
 | **$1,200** | [Integrate Liquity V1 Stability Pool for LUSD Collateral Yield](https://github.com/ubiquity/ubiquity-dollar/issues/997) · Core-team restriction reported | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 |  | 1y |
 | **$1,200** | [GitHub Decoupling](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385) · Core-team restriction reported | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 3 |  | 1y |
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 136 sub |  | due 29d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 142 sub |  | due 29d |
 | **$900** | [Nomic Embeddings Model for +10% Accuracy](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/111) · Core-team restriction reported | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 3 |  | 1y |
 | **$600** | [command-plan](https://github.com/ubiquity-os/plugins-wishlist/issues/78) | [ubiquity-os/plugins-wishlist](https://github.com/ubiquity-os/plugins-wishlist) ✅ | 0 |  | DevPool · Crypto wallet | 4 |  | 1y |
 | **$600** | [Implement Differential Reward Distribution for Reopened Issues](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/301) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 6 |  | 1y |
@@ -89,7 +94,7 @@ Plus 51 older bounties on issues opened more than two years ago and 5 crowded on
 
 Find a real vulnerability, get paid. These aren't fixed price tasks: programs pay **up to** their max for a valid report, and audit contests split a prize pool between researchers. Most pay in USDC and many need KYC.
 
-**Top bug bounty programs** (142 live on Immunefi, biggest first)
+**Top bug bounty programs** (143 live on Immunefi, biggest first)
 
 | Up to | Program | Stack | KYC |
 |---:|---|---|:---:|

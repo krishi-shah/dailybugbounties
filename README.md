@@ -22,7 +22,7 @@ Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opir
 ## Today's top bounties
 
 <!-- FEED:START -->
-**33 open bounties worth $22,580** · 0 new today · 6 with nobody trying yet · updated 2026-12-20 20:36 UTC
+**33 open bounties worth $22,580** · 0 new today · 6 with nobody trying yet · updated 2026-12-21 13:07 UTC
 
 **Sources:** DevPool 29 · Superteam 3 · Label 1  
 **Pays via:** Crypto wallet 32 · Ask maintainer 1 · **✅ Verified payers:** 27  
@@ -34,15 +34,15 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 133 sub |  | due 30d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 136 sub |  | due 29d |
 | **$75** | [Formal Deduplication](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74) · Core-team restriction reported | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 4 | 1 | 1y |
-| **$75** | [Dismiss reverted-receipt toasts when the status clears](https://github.com/ubiquity/stake.ubq.fi/issues/44) · Core-team restriction reported | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 5 |  | 79d |
-| **$18** | [Enable JavaScript inputs in the JSX lint recipe](https://github.com/ubiquity/ts-template/issues/106) · Core-team restriction reported | [ubiquity/ts-template](https://github.com/ubiquity/ts-template) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 6 |  | 79d |
-| **$150** | [Preserve token selector holdings and amount labels across inventory refreshes](https://github.com/ubiquity/uusd.ubq.fi/issues/92) · Core-team restriction reported | [ubiquity/uusd.ubq.fi](https://github.com/ubiquity/uusd.ubq.fi) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 2 | 4 | 89d |
-| **$75** | [Preserve explicit repository choice and title edits in the proposal router](https://github.com/ubiquity/.github/issues/137) · Core-team restriction reported | [ubiquity/.github](https://github.com/ubiquity/.github) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 4 |  | 89d |
-| **$75** | [Reminder is sent on PR reopening even with no assignee](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/issues/135) · Core-team restriction reported | [ubiquity-os-marketplace/daemon-disqualifier](https://github.com/ubiquity-os-marketplace/daemon-disqualifier) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 3 | 2 | 249d |
-| **$75** | [CoWSwap Integration Improvements](https://github.com/ubiquity/uusd.ubq.fi/issues/47) · Core-team restriction reported | [ubiquity/uusd.ubq.fi](https://github.com/ubiquity/uusd.ubq.fi) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 1 | 1 | 257d |
-| **$2,600** | [\[Contribution\] BusKill](https://github.com/QubesOS/qubes-issues/issues/10567) | [QubesOS/qubes-issues](https://github.com/QubesOS/qubes-issues) | 625 |  | Label · Ask maintainer | 0 |  | 342d |
+| **$75** | [Dismiss reverted-receipt toasts when the status clears](https://github.com/ubiquity/stake.ubq.fi/issues/44) · Core-team restriction reported | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 5 |  | 80d |
+| **$18** | [Enable JavaScript inputs in the JSX lint recipe](https://github.com/ubiquity/ts-template/issues/106) · Core-team restriction reported | [ubiquity/ts-template](https://github.com/ubiquity/ts-template) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 6 | 1 | 80d |
+| **$150** | [Preserve token selector holdings and amount labels across inventory refreshes](https://github.com/ubiquity/uusd.ubq.fi/issues/92) · Core-team restriction reported | [ubiquity/uusd.ubq.fi](https://github.com/ubiquity/uusd.ubq.fi) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 2 | 4 | 90d |
+| **$75** | [Preserve explicit repository choice and title edits in the proposal router](https://github.com/ubiquity/.github/issues/137) · Core-team restriction reported | [ubiquity/.github](https://github.com/ubiquity/.github) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 4 |  | 90d |
+| **$75** | [Reminder is sent on PR reopening even with no assignee](https://github.com/ubiquity-os-marketplace/daemon-disqualifier/issues/135) · Core-team restriction reported | [ubiquity-os-marketplace/daemon-disqualifier](https://github.com/ubiquity-os-marketplace/daemon-disqualifier) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 3 | 2 | 250d |
+| **$75** | [CoWSwap Integration Improvements](https://github.com/ubiquity/uusd.ubq.fi/issues/47) · Core-team restriction reported | [ubiquity/uusd.ubq.fi](https://github.com/ubiquity/uusd.ubq.fi) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 1 | 1 | 258d |
+| **$2,600** | [\[Contribution\] BusKill](https://github.com/QubesOS/qubes-issues/issues/10567) | [QubesOS/qubes-issues](https://github.com/QubesOS/qubes-issues) | 625 |  | Label · Ask maintainer | 0 |  | 343d |
 | **$1,800** | [UbiquityOS Sprint Management Dashboard](https://github.com/ubiquity-os/.github/issues/14) · Core-team restriction reported | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 1 |  | 1y |
 | **$450** | [Plugin health monitor](https://github.com/ubiquity-os/.github/issues/12) · Core-team restriction reported | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 2 | 2 | 1y |
 | **$600** | [command-plan](https://github.com/ubiquity-os/plugins-wishlist/issues/78) | [ubiquity-os/plugins-wishlist](https://github.com/ubiquity-os/plugins-wishlist) ✅ | 0 |  | DevPool · Crypto wallet | 4 |  | 1y |
@@ -65,8 +65,8 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 | **$50** | [Test ubiquity-os](https://github.com/ondecentral/Lucia-SDK-Experimental/issues/17) | [ondecentral/Lucia-SDK-Experimental](https://github.com/ondecentral/Lucia-SDK-Experimental) | 0 | JavaScript | DevPool · Crypto wallet | 2 | 1 | 1y |
 | **$450** | [Review Incentive Double Check Calculations](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/260) · Core-team restriction reported | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 4 |  | 1y |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
-| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 111 sub |  | due 22d |
-| **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 50 sub |  | due 4d |
+| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 113 sub |  | due 21d |
+| **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 50 sub |  | due 3d |
 
 Plus 51 older bounties on issues opened more than two years ago and 5 crowded ones with 10 or more PRs and attempts already: see [`data/bounties.json`](data/bounties.json).
 
@@ -74,13 +74,13 @@ Plus 51 older bounties on issues opened more than two years ago and 5 crowded on
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 111 sub |  | due 22d |
-| **$2,600** | [\[Contribution\] BusKill](https://github.com/QubesOS/qubes-issues/issues/10567) | [QubesOS/qubes-issues](https://github.com/QubesOS/qubes-issues) | 625 |  | Label · Ask maintainer | 0 |  | 342d |
+| **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 113 sub |  | due 21d |
+| **$2,600** | [\[Contribution\] BusKill](https://github.com/QubesOS/qubes-issues/issues/10567) | [QubesOS/qubes-issues](https://github.com/QubesOS/qubes-issues) | 625 |  | Label · Ask maintainer | 0 |  | 343d |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
 | **$1,800** | [UbiquityOS Sprint Management Dashboard](https://github.com/ubiquity-os/.github/issues/14) · Core-team restriction reported | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 1 |  | 1y |
 | **$1,200** | [Integrate Liquity V1 Stability Pool for LUSD Collateral Yield](https://github.com/ubiquity/ubiquity-dollar/issues/997) · Core-team restriction reported | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 |  | 1y |
 | **$1,200** | [GitHub Decoupling](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385) · Core-team restriction reported | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 3 |  | 1y |
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 133 sub |  | due 30d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 136 sub |  | due 29d |
 | **$900** | [Nomic Embeddings Model for +10% Accuracy](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/111) · Core-team restriction reported | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 3 |  | 1y |
 | **$600** | [command-plan](https://github.com/ubiquity-os/plugins-wishlist/issues/78) | [ubiquity-os/plugins-wishlist](https://github.com/ubiquity-os/plugins-wishlist) ✅ | 0 |  | DevPool · Crypto wallet | 4 |  | 1y |
 | **$600** | [Implement Differential Reward Distribution for Reopened Issues](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/301) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 6 |  | 1y |
@@ -88,13 +88,6 @@ Plus 51 older bounties on issues opened more than two years ago and 5 crowded on
 ### 🛡️ Security bug bounties
 
 Find a real vulnerability, get paid. These aren't fixed price tasks: programs pay **up to** their max for a valid report, and audit contests split a prize pool between researchers. Most pay in USDC and many need KYC.
-
-**Audit contests running now**
-
-| Prize pool | Contest | Platform | Ends |
-|---:|---|---|---:|
-| **$25,000** | [Polyester](https://immunefi.com/audit-competition/audit-comp-polyester/) | Immunefi | due today |
-| **$21,000** | [Intmax V3](https://immunefi.com/audit-competition/audit-comp-intmax-v3/) | Immunefi | due today |
 
 **Top bug bounty programs** (142 live on Immunefi, biggest first)
 

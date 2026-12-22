@@ -3,7 +3,49 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:38:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:47:08 +0000</lastBuildDate>
+<item>
+<title>$150 · kyegomez/swarms · [BOUNTY][Docs] Traditional Chinese (zh-TW) quickstart vertical — US$150 proposal (Platinum tier)</title>
+<link>https://github.com/kyegomez/swarms/issues/4578</link>
+<guid isPermaLink="true">https://github.com/kyegomez/swarms/issues/4578</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Traditional Chinese README (README.zh-TW.md) — US$100 proposal</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6574</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6574</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · akash-network/website · [BOUNTY][Docs] Traditional Chinese (zh-TW) deployment getting-started guide — US$100 proposal</title>
+<link>https://github.com/akash-network/website/issues/1492</link>
+<guid isPermaLink="true">https://github.com/akash-network/website/issues/1492</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Vietnamese (vi) Prompt Writing &amp; Quickstart Guide ($50)</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1689</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1689</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Japanese (ja) Prompt Writing Guide (docs/prompt-guide.ja.md) — $50 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1684</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1684</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Grid trading user guide (EN + zh-CN): configure, risk limits, auto-pause — $50 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1683</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1683</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
 <item>
 <title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Refresh Getting Started (EN + zh-CN): fix broken quick-start commands, add exchange guide index — $100 proposal</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1657</link>
@@ -15,27 +57,6 @@
 <title>$50 · NoFxAiOS/nofx · [BOUNTY Proposal] Prevent unintended CloseAll on invalid/zero box data in detectBoxBreakout ($50)</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1669</link>
 <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1669</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY CLAIM] Fix stale key cache in CryptoService.initialize and loopback detection in crypto.ts (#1662) ($50)</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1666</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1666</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY Proposal] Use final-cycle market price for end-of-data liquidation ($50 requested)</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1655</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1655</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$50 · NoFxAiOS/nofx · BOUNTY CLAIM] Fix leap-year candle timestamp crash, UTF-8 CSV encoding, and unclosed SQLite handle in scripts/optimize/extract.py ($50)</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1653</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1653</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
 </item>
@@ -332,26 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/26</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 1 tries · </description>
-</item>
-<item>
-<title>$225 · ubiquity-os-marketplace/text-conversation-rewards · Retry and token limits</title>
-<link>https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/330</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 4 tries · TypeScript</description>
-</item>
-<item>
-<title>$200 · dictation-toolbox/Caster · Integration with OS accessibility APIs</title>
-<link>https://github.com/dictation-toolbox/Caster/issues/814</link>
-<guid isPermaLink="true">https://github.com/dictation-toolbox/Caster/issues/814</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>issuehunt · 0 tries · Python</description>
-</item>
-<item>
-<title>$150 · ubiquity/uusd.ubq.fi · Preserve token selector holdings and amount labels across inventory refreshes</title>
-<link>https://github.com/ubiquity/uusd.ubq.fi/issues/92</link>
-<guid isPermaLink="true">https://github.com/ubiquity/uusd.ubq.fi/issues/92</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 2 tries · TypeScript</description>
 </item>
 </channel></rss>

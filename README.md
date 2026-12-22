@@ -22,11 +22,11 @@ Daily Bug Bounties collects open bounties from **Algora**, **IssueHunt**, **Opir
 ## Today's top bounties
 
 <!-- FEED:START -->
-**41 open bounties worth $23,230** · 6 new today · 13 with nobody trying yet · updated 2026-12-22 12:47 UTC
+**45 open bounties worth $23,710** · 10 new today · 16 with nobody trying yet · updated 2026-12-22 22:06 UTC
 
-**Sources:** DevPool 29 · Title 8 · Superteam 3 · Label 1  
-**Pays via:** Crypto wallet 32 · Ask maintainer 9 · **✅ Verified payers:** 28  
-**Languages:** TypeScript 24 · Go 5 · Solidity 2 · Python 1 · JavaScript 1
+**Sources:** DevPool 29 · Title 12 · Superteam 3 · Label 1  
+**Pays via:** Crypto wallet 32 · Ask maintainer 13 · **✅ Verified payers:** 29  
+**Languages:** TypeScript 26 · Go 5 · Python 3 · Solidity 2 · JavaScript 1
 
 ### 🆕 Latest bounties
 
@@ -34,15 +34,19 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 
 | Payout | Issue | Repo | ★ | Lang | Source · pays via | Tries | PRs | Age |
 |---:|---|---|---:|---|---|---:|---:|---:|
-| **$100** | [\[BOUNTY\]\[Docs\] Traditional Chinese README (README.zh-TW.md) — US$100 proposa…](https://github.com/firecrawl/firecrawl/issues/6574) 🆕 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ✅ | 222,911 | TypeScript | Title · Ask maintainer | 0 |  | 0d |
+| **$50** | [Would you open a $50 bounty for 1× / 2× NVIDIA Tesla V100 32 GB (64 GB HBM2) rec…](https://github.com/sybil-solutions/local-ai-registry/issues/773) 🆕 | [sybil-solutions/local-ai-registry](https://github.com/sybil-solutions/local-ai-registry) | 564 | Python | Title · Ask maintainer | 0 | 1 | 0d |
+| **$100** | [\[BOUNTY\]\[Docs\] Simplified Chinese (zh-CN) deployment getting-started guide —…](https://github.com/akash-network/website/issues/1493) 🆕 | [akash-network/website](https://github.com/akash-network/website) | 159 | TypeScript | Title · Ask maintainer | 0 |  | 0d |
+| **$100** | [\[BOUNTY\]\[Docs\] Simplified Chinese README (README.zh-CN.md) — US$100 proposal](https://github.com/firecrawl/firecrawl/issues/6579) 🆕 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ✅ | 223,094 | TypeScript | Title · Ask maintainer | 0 |  | 0d |
+| **$60** | [\[BOUNTY\]\[Docs\] Simplified Chinese versions of Migration Guide + PnL guide — …](https://github.com/NoFxAiOS/nofx/issues/1697) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,465 | Go | Title · Ask maintainer | 0 | 1 | 0d |
+| **$120** | [\[BOUNTY\]\[Docs\] Simplified Chinese (zh-CN) quickstart vertical — US$120 propo…](https://github.com/kyegomez/swarms/issues/4581) 🆕 | [kyegomez/swarms](https://github.com/kyegomez/swarms) | 7,481 | Python | Title · Ask maintainer | 0 |  | 0d |
+| **$100** | [\[BOUNTY\]\[Docs\] Simplified Chinese translation of the API Reference (docs/api…](https://github.com/NoFxAiOS/nofx/issues/1693) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,465 | Go | Title · Ask maintainer | 0 |  | 0d |
+| **$100** | [\[BOUNTY CLAIM\] Docs: Simplified Chinese translation of the Frontier trade-plan…](https://github.com/NoFxAiOS/nofx/issues/1691) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,465 | Go | Title · Ask maintainer | 0 |  | 0d |
+| **$100** | [\[BOUNTY\]\[Docs\] Traditional Chinese README (README.zh-TW.md) — US$100 proposa…](https://github.com/firecrawl/firecrawl/issues/6574) 🆕 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ✅ | 223,094 | TypeScript | Title · Ask maintainer | 0 |  | 0d |
 | **$100** | [\[BOUNTY\]\[Docs\] Traditional Chinese (zh-TW) deployment getting-started guide …](https://github.com/akash-network/website/issues/1492) 🆕 | [akash-network/website](https://github.com/akash-network/website) | 159 | TypeScript | Title · Ask maintainer | 0 |  | 0d |
-| **$150** | [\[BOUNTY\]\[Docs\] Traditional Chinese (zh-TW) quickstart vertical — US$150 prop…](https://github.com/kyegomez/swarms/issues/4578) 🆕 | [kyegomez/swarms](https://github.com/kyegomez/swarms) | 7,480 | Python | Title · Ask maintainer | 0 |  | 0d |
-| **$50** | [\[BOUNTY\]\[Docs\] Vietnamese (vi) Prompt Writing & Quickstart Guide ($50)](https://github.com/NoFxAiOS/nofx/issues/1689) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,464 | Go | Title · Ask maintainer | 0 |  | 0d |
-| **$50** | [\[BOUNTY\]\[Docs\] Japanese (ja) Prompt Writing Guide (docs/prompt-guide.ja.md) …](https://github.com/NoFxAiOS/nofx/issues/1684) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,464 | Go | Title · Ask maintainer | 0 |  | 0d |
-| **$50** | [\[BOUNTY\]\[Docs\] Grid trading user guide (EN + zh-CN): configure, risk limits,…](https://github.com/NoFxAiOS/nofx/issues/1683) 🆕 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,464 | Go | Title · Ask maintainer | 0 |  | 0d |
-| **$50** | [\[BOUNTY Proposal\] Prevent unintended CloseAll on invalid/zero box data in dete…](https://github.com/NoFxAiOS/nofx/issues/1669) | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,464 | Go | Title · Ask maintainer | 0 | 3 | 1d |
-| **$100** | [\[BOUNTY\]\[Docs\] Refresh Getting Started (EN + zh-CN): fix broken quick-start …](https://github.com/NoFxAiOS/nofx/issues/1657) | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,464 | Go | Title · Ask maintainer | 0 |  | 1d |
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 146 sub |  | due 28d |
+| **$150** | [\[BOUNTY\]\[Docs\] Traditional Chinese (zh-TW) quickstart vertical — US$150 prop…](https://github.com/kyegomez/swarms/issues/4578) 🆕 | [kyegomez/swarms](https://github.com/kyegomez/swarms) | 7,481 | Python | Title · Ask maintainer | 0 |  | 0d |
+| **$100** | [\[BOUNTY\]\[Docs\] Refresh Getting Started (EN + zh-CN): fix broken quick-start …](https://github.com/NoFxAiOS/nofx/issues/1657) | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,465 | Go | Title · Ask maintainer | 0 |  | 1d |
+| **$50** | [\[BOUNTY Proposal\] Use final-cycle market price for end-of-data liquidation ($5…](https://github.com/NoFxAiOS/nofx/issues/1655) | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13,465 | Go | Title · Ask maintainer | 0 |  | 1d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 150 sub |  | due 28d |
 | **$75** | [Formal Deduplication](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74) · Core-team restriction reported | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 4 | 1 | 1y |
 | **$75** | [Dismiss reverted-receipt toasts when the status clears](https://github.com/ubiquity/stake.ubq.fi/issues/44) · Core-team restriction reported | [ubiquity/stake.ubq.fi](https://github.com/ubiquity/stake.ubq.fi) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 5 |  | 81d |
 | **$18** | [Enable JavaScript inputs in the JSX lint recipe](https://github.com/ubiquity/ts-template/issues/106) · Core-team restriction reported | [ubiquity/ts-template](https://github.com/ubiquity/ts-template) ✅ | 1 | TypeScript | DevPool · Crypto wallet | 6 | 1 | 81d |
@@ -74,7 +78,7 @@ Newest first. 🆕 marks bounties that showed up today. ✅ marks repos that hav
 | **$450** | [Review Incentive Double Check Calculations](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/260) · Core-team restriction reported | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 4 |  | 1y |
 | **$2,400** | [Add `UUSD` and `UBQ` tokens to popular services](https://github.com/ubiquity/ubiquity-dollar/issues/984) | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 | 1 | 1y |
 | **$5,000** | [MultiHopper Build & Route Challenge \| Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/) | [MultiHopper](https://superteam.fun/earn/s/multihopper/) |  |  | Superteam · Crypto wallet | 116 sub |  | due 20d |
-| **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 53 sub |  | due 2d |
+| **$500** | [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards/) | [OOBE Protocol](https://superteam.fun/earn/s/oobeprotocol/) |  |  | Superteam · Crypto wallet | 54 sub |  | due 2d |
 
 Plus 54 older bounties on issues opened more than two years ago and 5 crowded ones with 10 or more PRs and attempts already: see [`data/bounties.json`](data/bounties.json).
 
@@ -88,7 +92,7 @@ Plus 54 older bounties on issues opened more than two years ago and 5 crowded on
 | **$1,800** | [UbiquityOS Sprint Management Dashboard](https://github.com/ubiquity-os/.github/issues/14) · Core-team restriction reported | [ubiquity-os/.github](https://github.com/ubiquity-os/.github) ✅ | 0 |  | DevPool · Crypto wallet | 1 |  | 1y |
 | **$1,200** | [Integrate Liquity V1 Stability Pool for LUSD Collateral Yield](https://github.com/ubiquity/ubiquity-dollar/issues/997) · Core-team restriction reported | [ubiquity/ubiquity-dollar](https://github.com/ubiquity/ubiquity-dollar) ✅ | 39 | Solidity | DevPool · Crypto wallet | 0 |  | 1y |
 | **$1,200** | [GitHub Decoupling](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385) · Core-team restriction reported | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 3 |  | 1y |
-| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 146 sub |  | due 28d |
+| **$1,000** | [Build Station: Winter Challenge \| Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/) | [Superteam Vietnam](https://superteam.fun/earn/s/superteamvn/) |  |  | Superteam · Crypto wallet | 150 sub |  | due 28d |
 | **$900** | [Nomic Embeddings Model for +10% Accuracy](https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/111) · Core-team restriction reported | [ubiquity-os-marketplace/text-vector-embeddings](https://github.com/ubiquity-os-marketplace/text-vector-embeddings) ✅ | 0 | TypeScript | DevPool · Crypto wallet | 3 |  | 1y |
 | **$600** | [command-plan](https://github.com/ubiquity-os/plugins-wishlist/issues/78) | [ubiquity-os/plugins-wishlist](https://github.com/ubiquity-os/plugins-wishlist) ✅ | 0 |  | DevPool · Crypto wallet | 4 |  | 1y |
 | **$600** | [Implement Differential Reward Distribution for Reopened Issues](https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/301) | [ubiquity-os-marketplace/text-conversation-rewards](https://github.com/ubiquity-os-marketplace/text-conversation-rewards) ✅ | 3 | TypeScript | DevPool · Crypto wallet | 6 |  | 1y |
@@ -102,7 +106,7 @@ Find a real vulnerability, get paid. These aren't fixed price tasks: programs pa
 | Up to | Program | Stack | KYC |
 |---:|---|---|:---:|
 | **$10,000,000** | [Sky](https://immunefi.com/bug-bounty/sky/) | Solidity | no |
-| **$6,000,000** | [USDT0](https://immunefi.com/bug-bounty/usdt0/) | Typescript, Solidity | yes |
+| **$6,000,000** | [TENET](https://immunefi.com/bug-bounty/tenet/) | Typescript, Solidity | yes |
 | **$5,000,000** | [GMX](https://immunefi.com/bug-bounty/gmx/) | JavaScript, Solidity, Typescript | no |
 | **$5,000,000** | [Spark](https://immunefi.com/bug-bounty/sparklend/) |  | no |
 | **$3,500,000** | [Stargate](https://immunefi.com/bug-bounty/stargate/) | Solidity | yes |

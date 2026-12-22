@@ -3,13 +3,48 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Tue, 22 Dec 2026 12:47:08 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 22:06:10 +0000</lastBuildDate>
 <item>
 <title>$150 · kyegomez/swarms · [BOUNTY][Docs] Traditional Chinese (zh-TW) quickstart vertical — US$150 proposal (Platinum tier)</title>
 <link>https://github.com/kyegomez/swarms/issues/4578</link>
 <guid isPermaLink="true">https://github.com/kyegomez/swarms/issues/4578</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$120 · kyegomez/swarms · [BOUNTY][Docs] Simplified Chinese (zh-CN) quickstart vertical — US$120 proposal (Platinum tier)</title>
+<link>https://github.com/kyegomez/swarms/issues/4581</link>
+<guid isPermaLink="true">https://github.com/kyegomez/swarms/issues/4581</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · akash-network/website · [BOUNTY][Docs] Simplified Chinese (zh-CN) deployment getting-started guide — US$100 proposal</title>
+<link>https://github.com/akash-network/website/issues/1493</link>
+<guid isPermaLink="true">https://github.com/akash-network/website/issues/1493</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — US$100 proposal</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6579</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6579</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Simplified Chinese translation of the API Reference (docs/api/API_REFERENCE.zh-CN.md) — $100 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1693</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1693</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$100 · NoFxAiOS/nofx · [BOUNTY CLAIM] Docs: Simplified Chinese translation of the Frontier trade-planning guide (docs/features/trade-planning.zh-CN.md) — $100 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1691</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1691</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Traditional Chinese README (README.zh-TW.md) — US$100 proposal</title>
@@ -26,25 +61,18 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Vietnamese (vi) Prompt Writing &amp; Quickstart Guide ($50)</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1689</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1689</guid>
+<title>$60 · NoFxAiOS/nofx · [BOUNTY][Docs] Simplified Chinese versions of Migration Guide + PnL guide — US$60 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1697</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1697</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
 </item>
 <item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Japanese (ja) Prompt Writing Guide (docs/prompt-guide.ja.md) — $50 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1684</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1684</guid>
+<title>$50 · sybil-solutions/local-ai-registry · Would you open a $50 bounty for 1× / 2× NVIDIA Tesla V100 32 GB (64 GB HBM2) recipe?</title>
+<link>https://github.com/sybil-solutions/local-ai-registry/issues/773</link>
+<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/773</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Grid trading user guide (EN + zh-CN): configure, risk limits, auto-pause — $50 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1683</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1683</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
+<description>title · 0 tries · Python</description>
 </item>
 <item>
 <title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Refresh Getting Started (EN + zh-CN): fix broken quick-start commands, add exchange guide index — $100 proposal</title>
@@ -54,9 +82,9 @@
 <description>title · 0 tries · Go</description>
 </item>
 <item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY Proposal] Prevent unintended CloseAll on invalid/zero box data in detectBoxBreakout ($50)</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1669</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1669</guid>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY Proposal] Use final-cycle market price for end-of-data liquidation ($50 requested)</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1655</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1655</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
 </item>
@@ -325,33 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity/.github/issues/123</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$300 · ubiquity-os-marketplace/text-vector-embeddings · Improving Recommendations</title>
-<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 6 tries · TypeScript</description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; Contributor Class v2</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/48</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/48</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · </description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Generalized &quot;GitHub Webhook + Contributor Role -&gt; Rewards&quot; With Config v3</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/47</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/47</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · </description>
-</item>
-<item>
-<title>$300 · ubiquity-os/plugins-wishlist · Check dev experience on starting an issue</title>
-<link>https://github.com/ubiquity-os/plugins-wishlist/issues/26</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugins-wishlist/issues/26</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 1 tries · </description>
 </item>
 </channel></rss>

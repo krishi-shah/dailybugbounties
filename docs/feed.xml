@@ -3,27 +3,48 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Wed, 23 Dec 2026 12:25:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:59:52 +0000</lastBuildDate>
+<item>
+<title>$150 · NoFxAiOS/nofx · [BOUNTY][Docs] English guide: Paper Trading &amp; Risk Limits - US$150 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1735</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1735</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
 <item>
 <title>$150 · NoFxAiOS/nofx · [BOUNTY CLAIM][Docs] Spanish (es) README — US$150 proposal</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1718</link>
 <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1718</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
+<description>title · 1 tries · Go</description>
 </item>
 <item>
-<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Simplified Chinese (zh-CN) SELF_HOST + CONTRIBUTING — US$100 proposal</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6592</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6592</guid>
+<title>$100 · jhipster/prettier-java · Asking: would a Simplified Chinese README + CONTRIBUTING be eligible for a $100 bounty?</title>
+<link>https://github.com/jhipster/prettier-java/issues/1178</link>
+<guid isPermaLink="true">https://github.com/jhipster/prettier-java/issues/1178</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 1 tries · TypeScript</description>
+<description>title · 0 tries · Java</description>
+</item>
+<item>
+<title>$100 · urllib3/urllib3 · [Bounty proposal] Simplified Chinese README (README.zh-CN.md) — $100</title>
+<link>https://github.com/urllib3/urllib3/issues/5486</link>
+<guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5486</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Arabic README (README.ar.md) - US$100 proposal</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6601</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6601</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] German (de) README (README.de.md) — US$100 proposal</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6591</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6591</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
+<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] German (de) FAQ + Getting Started guide — US$100 proposal</title>
@@ -37,12 +58,19 @@
 <link>https://github.com/akash-network/website/issues/1494</link>
 <guid isPermaLink="true">https://github.com/akash-network/website/issues/1494</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
+<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Spanish README (README.es.md) — US$100 proposal</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6586</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6586</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 2 tries · TypeScript</description>
+</item>
+<item>
+<title>$75 · akash-network/website · [BOUNTY][Docs] Arabic (ar) deployment getting-started guide — US$75 proposal</title>
+<link>https://github.com/akash-network/website/issues/1498</link>
+<guid isPermaLink="true">https://github.com/akash-network/website/issues/1498</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -82,6 +110,20 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
+<title>$50 · AI-WorkDeck/aiworkdeck · [BOUNTY][Docs] Arabic (ar) README (README.ar.md) - US$50 proposal</title>
+<link>https://github.com/AI-WorkDeck/aiworkdeck/issues/2593</link>
+<guid isPermaLink="true">https://github.com/AI-WorkDeck/aiworkdeck/issues/2593</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$50 · AI-WorkDeck/aiworkdeck · [BOUNTY][Docs] 日本語翻訳 docs/mcp-server.ja.md — US$50提案</title>
+<link>https://github.com/AI-WorkDeck/aiworkdeck/issues/2591</link>
+<guid isPermaLink="true">https://github.com/AI-WorkDeck/aiworkdeck/issues/2591</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · JavaScript</description>
+</item>
+<item>
 <title>$50 · MiniMax-AI/minimax-code · [BOUNTY][Docs] German README (README_DE.md) — $50 proposal</title>
 <link>https://github.com/MiniMax-AI/minimax-code/issues/739</link>
 <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code/issues/739</guid>
@@ -99,13 +141,6 @@
 <title>$50 · MiniMax-AI/minimax-code · [BOUNTY][Docs] Korean README (README_KO.md) — $50 proposal</title>
 <link>https://github.com/MiniMax-AI/minimax-code/issues/738</link>
 <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code/issues/738</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · akash-network/website · [BOUNTY][Design] README visual polish for the website repo (Readme.md) — US$50 proposal</title>
-<link>https://github.com/akash-network/website/issues/1496</link>
-<guid isPermaLink="true">https://github.com/akash-network/website/issues/1496</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -198,21 +233,14 @@
 <link>https://github.com/akash-network/website/issues/1493</link>
 <guid isPermaLink="true">https://github.com/akash-network/website/issues/1493</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
+<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — US$100 proposal</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6579</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6579</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Simplified Chinese translation of the API Reference (docs/api/API_REFERENCE.zh-CN.md) — $100 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1693</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1693</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
+<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · NoFxAiOS/nofx · [BOUNTY CLAIM] Docs: Simplified Chinese translation of the Frontier trade-planning guide (docs/features/trade-planning.zh-CN.md) — $100 proposal</title>
@@ -226,14 +254,14 @@
 <link>https://github.com/firecrawl/firecrawl/issues/6574</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6574</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
+<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · akash-network/website · [BOUNTY][Docs] Traditional Chinese (zh-TW) deployment getting-started guide — US$100 proposal</title>
 <link>https://github.com/akash-network/website/issues/1492</link>
 <guid isPermaLink="true">https://github.com/akash-network/website/issues/1492</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
+<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$50 · sybil-solutions/local-ai-registry · Would you open a $50 bounty for 1× / 2× NVIDIA Tesla V100 32 GB (64 GB HBM2) recipe?</title>
@@ -325,33 +353,5 @@
 <guid isPermaLink="true">https://github.com/ubiquity-os/.github/issues/14</guid>
 <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
 <description>devpool · 1 tries · </description>
-</item>
-<item>
-<title>$1,200 · ubiquity/ubiquity-dollar · Integrate Liquity V1 Stability Pool for LUSD Collateral Yield</title>
-<link>https://github.com/ubiquity/ubiquity-dollar/issues/997</link>
-<guid isPermaLink="true">https://github.com/ubiquity/ubiquity-dollar/issues/997</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · Solidity</description>
-</item>
-<item>
-<title>$1,200 · ubiquity-os-marketplace/text-conversation-rewards · GitHub Decoupling</title>
-<link>https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-conversation-rewards/issues/385</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 3 tries · TypeScript</description>
-</item>
-<item>
-<title>$1,200 · ubiquity-os/plugin-template · Make Knip and Jest workflows reusable</title>
-<link>https://github.com/ubiquity-os/plugin-template/issues/13</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os/plugin-template/issues/13</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 3 tries · TypeScript</description>
-</item>
-<item>
-<title>$1,000 · Sifchain/sifnode · [sifnode] $1000 bounty for implementing Google Cloud support for sifnode #503</title>
-<link>https://github.com/Sifchain/sifnode/issues/524</link>
-<guid isPermaLink="true">https://github.com/Sifchain/sifnode/issues/524</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Go</description>
 </item>
 </channel></rss>

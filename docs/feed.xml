@@ -3,11 +3,60 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Sat, 26 Dec 2026 11:46:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 20:58:40 +0000</lastBuildDate>
+<item>
+<title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Mattermost base integration with Send Message action and Message Received trigger — $200</title>
+<link>https://github.com/superplanehq/superplane/issues/10409</link>
+<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10409</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Telegram base integration with Send Message action and Message Received trigger — $200</title>
+<link>https://github.com/superplanehq/superplane/issues/10408</link>
+<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10408</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
 <item>
 <title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Feishu/Lark base integration with Send Message action and Message Received trigger — $200</title>
 <link>https://github.com/superplanehq/superplane/issues/10401</link>
 <guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10401</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$100 · fastify/fastify · [Docs + bounty request] Add README.id.md Indonesian translation — $100</title>
+<link>https://github.com/fastify/fastify/issues/7493</link>
+<guid isPermaLink="true">https://github.com/fastify/fastify/issues/7493</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$100 · activepieces/activepieces · [Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$100</title>
+<link>https://github.com/activepieces/activepieces/issues/18669</link>
+<guid isPermaLink="true">https://github.com/activepieces/activepieces/issues/18669</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: crawl a docs site into a local Markdown knowledge base with resume support</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6688</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6688</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · remotion-dev/remotion · [Bounty proposal $100] Lambda Python SDK example: batch-render from CSV props with dry-run mode</title>
+<link>https://github.com/remotion-dev/remotion/issues/14926</link>
+<guid isPermaLink="true">https://github.com/remotion-dev/remotion/issues/14926</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Turkish (tr) README + FAQ translation — US$100 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1814</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1814</guid>
 <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
 </item>
@@ -26,30 +75,9 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$100 · mem0ai/mem0 · [Bounty Proposal][Performance] Reduce Python-side Cassandra search latency while preserving top-10 results — US$100</title>
-<link>https://github.com/mem0ai/mem0/issues/8460</link>
-<guid isPermaLink="true">https://github.com/mem0ai/mem0/issues/8460</guid>
-<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$100 · urllib3/urllib3 · [Bounty proposal] Indonesian (id) README (README.id.md) — $100</title>
-<link>https://github.com/urllib3/urllib3/issues/5513</link>
-<guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5513</guid>
-<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
 <title>$100 · jhipster/jhipster-registry · Asking: would an Indonesian (Bahasa Indonesia) README + CONTRIBUTING be eligible for a $100 bounty?</title>
 <link>https://github.com/jhipster/jhipster-registry/issues/673</link>
 <guid isPermaLink="true">https://github.com/jhipster/jhipster-registry/issues/673</guid>
-<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · jhipster/generator-jhipster · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — $100</title>
-<link>https://github.com/jhipster/generator-jhipster/issues/37235</link>
-<guid isPermaLink="true">https://github.com/jhipster/generator-jhipster/issues/37235</guid>
 <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -59,13 +87,6 @@
 <guid isPermaLink="true">https://github.com/akash-network/website/issues/1502</guid>
 <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] JavaScript example: extract grant amount and deadline to structured JSON with Firecrawl</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6670</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6670</guid>
-<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 1 tries · TypeScript</description>
 </item>
 <item>
 <title>$100 · activepieces/activepieces · [BOUNTY][i18n] Yoruba (yo) translation pack — US$100 proposal</title>
@@ -89,18 +110,11 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$50 · sybil-solutions/local-ai-registry · [Bounty Proposal][Docs] Indonesian (id) contributor guide — $50</title>
-<link>https://github.com/sybil-solutions/local-ai-registry/issues/804</link>
-<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/804</guid>
+<title>$50 · comet-ml/opik · [Bounty proposal $50] Integration Cookbook: CSV/JSONL Q&amp;A to Opik Dataset with offline evaluation</title>
+<link>https://github.com/comet-ml/opik/issues/10805</link>
+<guid isPermaLink="true">https://github.com/comet-ml/opik/issues/10805</guid>
 <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · razzant/ouroboros · [Bounty Proposal] Simplified Chinese README (README.zh-CN.md) — $50</title>
-<link>https://github.com/razzant/ouroboros/issues/6538</link>
-<guid isPermaLink="true">https://github.com/razzant/ouroboros/issues/6538</guid>
-<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
+<description>title · 0 tries · Java</description>
 </item>
 <item>
 <title>$50 · zappa/Zappa · [Bounty Proposal] Simplified Chinese README (README.zh-CN.md) — $50</title>
@@ -152,13 +166,6 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Simplified Chinese (zh-CN) Lighter agent wallet guide + encryption README — $100 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1795</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1795</guid>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
 <title>$100 · akash-network/website · [Bounty Proposal $100] Beginner guide: deploy your first Python API on Akash Console</title>
 <link>https://github.com/akash-network/website/issues/1501</link>
 <guid isPermaLink="true">https://github.com/akash-network/website/issues/1501</guid>
@@ -206,13 +213,6 @@
 <guid isPermaLink="true">https://github.com/Stirling-Tools/Stirling-PDF/issues/9475</guid>
 <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Simplified Chinese (zh-CN) Claw402 + X402 payment guides — $100 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1782</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1782</guid>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$100 · tolgee/tolgee-platform · [Bounty Proposal][i18n] Vietnamese (vi) translation pack — US$100</title>
@@ -269,6 +269,13 @@
 <guid isPermaLink="true">https://github.com/jhipster/jhipster-registry/issues/672</guid>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Original zh-CN guide: log redaction &amp; reproducible issue reports — $100 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1758</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1758</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$100 · jhipster/prettier-java · Asking: would a Spanish README + CONTRIBUTING be eligible for a $100 bounty?</title>
@@ -344,13 +351,6 @@
 <title>$50 · MiniMax-AI/minimax-code · [BOUNTY][Docs] German README (README_DE.md) — $50 proposal</title>
 <link>https://github.com/MiniMax-AI/minimax-code/issues/739</link>
 <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code/issues/739</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · MiniMax-AI/minimax-code · [BOUNTY][Docs] Korean README (README_KO.md) — $50 proposal</title>
-<link>https://github.com/MiniMax-AI/minimax-code/issues/738</link>
-<guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code/issues/738</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>

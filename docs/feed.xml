@@ -3,7 +3,112 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Fri, 25 Dec 2026 22:00:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:46:26 +0000</lastBuildDate>
+<item>
+<title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Feishu/Lark base integration with Send Message action and Message Received trigger — $200</title>
+<link>https://github.com/superplanehq/superplane/issues/10401</link>
+<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10401</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$100 · urllib3/urllib3 · [Bounty Proposal $100] Cookbook example: retrying requests with exponential backoff and jitter</title>
+<link>https://github.com/urllib3/urllib3/issues/5514</link>
+<guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5514</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: monitor a page for changes with Firecrawl + diff alerts</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6684</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6684</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · mem0ai/mem0 · [Bounty Proposal][Performance] Reduce Python-side Cassandra search latency while preserving top-10 results — US$100</title>
+<link>https://github.com/mem0ai/mem0/issues/8460</link>
+<guid isPermaLink="true">https://github.com/mem0ai/mem0/issues/8460</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · urllib3/urllib3 · [Bounty proposal] Indonesian (id) README (README.id.md) — $100</title>
+<link>https://github.com/urllib3/urllib3/issues/5513</link>
+<guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5513</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · jhipster/jhipster-registry · Asking: would an Indonesian (Bahasa Indonesia) README + CONTRIBUTING be eligible for a $100 bounty?</title>
+<link>https://github.com/jhipster/jhipster-registry/issues/673</link>
+<guid isPermaLink="true">https://github.com/jhipster/jhipster-registry/issues/673</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · jhipster/generator-jhipster · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — $100</title>
+<link>https://github.com/jhipster/generator-jhipster/issues/37235</link>
+<guid isPermaLink="true">https://github.com/jhipster/generator-jhipster/issues/37235</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · akash-network/website · [Bounty Proposal $100] Beginner guide: deploy a Node.js API on Akash Console with SDL</title>
+<link>https://github.com/akash-network/website/issues/1502</link>
+<guid isPermaLink="true">https://github.com/akash-network/website/issues/1502</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] JavaScript example: extract grant amount and deadline to structured JSON with Firecrawl</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6670</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6670</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 1 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · activepieces/activepieces · [BOUNTY][i18n] Yoruba (yo) translation pack — US$100 proposal</title>
+<link>https://github.com/activepieces/activepieces/issues/18658</link>
+<guid isPermaLink="true">https://github.com/activepieces/activepieces/issues/18658</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$75 · mem0ai/mem0 · [Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$75</title>
+<link>https://github.com/mem0ai/mem0/issues/8459</link>
+<guid isPermaLink="true">https://github.com/mem0ai/mem0/issues/8459</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$75 · browserbase/stagehand · [Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$75</title>
+<link>https://github.com/browserbase/stagehand/issues/3774</link>
+<guid isPermaLink="true">https://github.com/browserbase/stagehand/issues/3774</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$50 · sybil-solutions/local-ai-registry · [Bounty Proposal][Docs] Indonesian (id) contributor guide — $50</title>
+<link>https://github.com/sybil-solutions/local-ai-registry/issues/804</link>
+<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/804</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$50 · razzant/ouroboros · [Bounty Proposal] Simplified Chinese README (README.zh-CN.md) — $50</title>
+<link>https://github.com/razzant/ouroboros/issues/6538</link>
+<guid isPermaLink="true">https://github.com/razzant/ouroboros/issues/6538</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$50 · zappa/Zappa · [Bounty Proposal] Simplified Chinese README (README.zh-CN.md) — $50</title>
+<link>https://github.com/zappa/Zappa/issues/1549</link>
+<guid isPermaLink="true">https://github.com/zappa/Zappa/issues/1549</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
 <item>
 <title>$150 · zitadel/zitadel · [Bounty Proposal][i18n] Vietnamese (vi) language pack — $150</title>
 <link>https://github.com/zitadel/zitadel/issues/13342</link>
@@ -38,13 +143,6 @@
 <guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6423</guid>
 <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Rust</description>
-</item>
-<item>
-<title>$100 · fastify/fastify · [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm/yarn — $100</title>
-<link>https://github.com/fastify/fastify/issues/7475</link>
-<guid isPermaLink="true">https://github.com/fastify/fastify/issues/7475</guid>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · JavaScript</description>
 </item>
 <item>
 <title>$100 · activepieces/activepieces · [Bounty Proposal][i18n] Arabic (ar) translation pack — US$100 proposal</title>
@@ -229,13 +327,6 @@
 <description>title · 1 tries · TypeScript</description>
 </item>
 <item>
-<title>$75 · akash-network/website · [BOUNTY][Docs] Arabic (ar) deployment getting-started guide — US$75 proposal</title>
-<link>https://github.com/akash-network/website/issues/1498</link>
-<guid isPermaLink="true">https://github.com/akash-network/website/issues/1498</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
 <title>$60 · sendaifun/solana-agent-kit · [BOUNTY][Docs] Japanese (ja) README and first-agent guide — US$60 proposal</title>
 <link>https://github.com/sendaifun/solana-agent-kit/issues/676</link>
 <guid isPermaLink="true">https://github.com/sendaifun/solana-agent-kit/issues/676</guid>
@@ -262,96 +353,5 @@
 <guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code/issues/738</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · sybil-solutions/local-ai-registry · [Bounty proposal] Spanish (es) contributor guide for the recipe kit — would you open a $50 docs bounty?</title>
-<link>https://github.com/sybil-solutions/local-ai-registry/issues/776</link>
-<guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/776</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · kyegomez/zeta · [BOUNTY][Docs] Japanese (ja) README and examples guide for Zeta — US$50 proposal</title>
-<link>https://github.com/kyegomez/zeta/issues/431</link>
-<guid isPermaLink="true">https://github.com/kyegomez/zeta/issues/431</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · woodser/monero-ts · [BOUNTY][Docs] Japanese (ja) README and usage guide for monero-ts — US$50 proposal</title>
-<link>https://github.com/woodser/monero-ts/issues/364</link>
-<guid isPermaLink="true">https://github.com/woodser/monero-ts/issues/364</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · jiayaoqijia/cryptoskill · [BOUNTY][Docs] Japanese (ja) README for CryptoSkill — US$50 proposal</title>
-<link>https://github.com/jiayaoqijia/cryptoskill/issues/90</link>
-<guid isPermaLink="true">https://github.com/jiayaoqijia/cryptoskill/issues/90</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$50 · BankrBot/skills · [BOUNTY][Docs] Japanese (ja) getting-started guide for Bankr Skills — US$50 proposal</title>
-<link>https://github.com/BankrBot/skills/issues/946</link>
-<guid isPermaLink="true">https://github.com/BankrBot/skills/issues/946</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · JavaScript</description>
-</item>
-<item>
-<title>$50 · MiniMax-AI/minimax-code · [Bounty Proposal] Japanese README (README_JA.md) — US$50</title>
-<link>https://github.com/MiniMax-AI/minimax-code/issues/735</link>
-<guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code/issues/735</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$40 · swcstudiospace/PumpDesk · [Bounty Proposal] Japanese quickstart translation (docs/i18n/ja) — US$40</title>
-<link>https://github.com/swcstudiospace/PumpDesk/issues/285</link>
-<guid isPermaLink="true">https://github.com/swcstudiospace/PumpDesk/issues/285</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$25 · BasedHardware/omi · [Bounty suggestion $25] parse_event_times ignores Google Calendar timeZone for floating dateTime</title>
-<link>https://github.com/BasedHardware/omi/issues/29851</link>
-<guid isPermaLink="true">https://github.com/BasedHardware/omi/issues/29851</guid>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$100 · akash-network/website · [BOUNTY][Docs] Simplified Chinese (zh-CN) deployment getting-started guide — US$100 proposal</title>
-<link>https://github.com/akash-network/website/issues/1493</link>
-<guid isPermaLink="true">https://github.com/akash-network/website/issues/1493</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — US$100 proposal</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6579</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6579</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Traditional Chinese README (README.zh-TW.md) — US$100 proposal</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6574</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6574</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · akash-network/website · [BOUNTY][Docs] Traditional Chinese (zh-TW) deployment getting-started guide — US$100 proposal</title>
-<link>https://github.com/akash-network/website/issues/1492</link>
-<guid isPermaLink="true">https://github.com/akash-network/website/issues/1492</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 1 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · flowdriveai/flowpilot · BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.</title>
-<link>https://github.com/flowdriveai/flowpilot/issues/46</link>
-<guid isPermaLink="true">https://github.com/flowdriveai/flowpilot/issues/46</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 0 tries · C</description>
 </item>
 </channel></rss>

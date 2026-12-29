@@ -3,13 +3,34 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Tue, 29 Dec 2026 13:38:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:44:47 +0000</lastBuildDate>
 <item>
 <title>$300 · urllib3/urllib3 · [Bounty Proposal] Advanced cookbook: resilient document fetching with streaming, timeouts, retries and pool sizing, US$300</title>
 <link>https://github.com/urllib3/urllib3/issues/5536</link>
 <guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5536</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$200 · urllib3/urllib3 · [Bounty Proposal $200] Cookbook: mTLS client-certificate requests with a private CA, tested against a local TLS server</title>
+<link>https://github.com/urllib3/urllib3/issues/5537</link>
+<guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5537</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$200 · hummingbot/hummingbot · [Bounty Proposal] Candle/backtest data-integrity QA harness — $200</title>
+<link>https://github.com/hummingbot/hummingbot/issues/8695</link>
+<guid isPermaLink="true">https://github.com/hummingbot/hummingbot/issues/8695</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$200 · NoFxAiOS/nofx · [BOUNTY][Testing/QA] Hyperliquid testnet E2E verification harness — $200 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1858</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1858</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$200 · superplanehq/superplane · [Integration request + bounty proposal] WhatsApp Business base integration with Send Message action and Message Received trigger — US$200</title>
@@ -54,11 +75,32 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
+<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] French (fr) README + FAQ (docs/i18n/fr/README.md, docs/guides/faq.fr.md) — US$100 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1849</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1849</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
 <title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Go SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/go-sdk/examples)</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6761</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6761</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$90 · superplanehq/superplane · [Bounty Proposal] Pushover integration — Send Notification component — US$90</title>
+<link>https://github.com/superplanehq/superplane/issues/10474</link>
+<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10474</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$90 · CapSoftware/Cap · Proposal: Indonesian README translation (README.id.md) — requesting assignment and $90 bounty confirmation</title>
+<link>https://github.com/CapSoftware/Cap/issues/6589</link>
+<guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6589</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Rust</description>
 </item>
 <item>
 <title>$90 · superplanehq/superplane · [Bounty Proposal] Google Chat integration — Send Message (webhook) component — US$90</title>
@@ -110,6 +152,13 @@
 <description>title · 0 tries · Python</description>
 </item>
 <item>
+<title>$50 · obsidianmd/obsidian-skills · [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50 USDC</title>
+<link>https://github.com/obsidianmd/obsidian-skills/issues/185</link>
+<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-skills/issues/185</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Shell</description>
+</item>
+<item>
 <title>$50 · NoFxAiOS/nofx · [BOUNTY][Small Feature] .env safety pre-flight checker (scripts/check_env_safety.py) — $50 proposal</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1852</link>
 <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1852</guid>
@@ -122,13 +171,6 @@
 <guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6570</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Rust</description>
-</item>
-<item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Indonesian (id) Official Accounts guide (docs/community/OFFICIAL_ACCOUNTS.id.md) — $50 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1851</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1851</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$50 · lastmile-ai/mcp-agent · [BOUNTY][Docs] Arabic (ar) README + hello-world example — US$50 USDC proposal</title>
@@ -152,18 +194,25 @@
 <description>title · 0 tries · Python</description>
 </item>
 <item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Simplified Chinese (zh-CN) SECURITY policy (.github/SECURITY.zh-CN.md) — $50 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1830</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1830</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
 <title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Bring the Chinese half of SECURITY.md to parity with the English half — $50 proposal</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1732</link>
 <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1732</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$40 · mastra-ai/mastra · [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $40 USDC fixed</title>
+<link>https://github.com/mastra-ai/mastra/issues/34698</link>
+<guid isPermaLink="true">https://github.com/mastra-ai/mastra/issues/34698</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$30 · vercel/ai · [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed</title>
+<link>https://github.com/vercel/ai/issues/26921</link>
+<guid isPermaLink="true">https://github.com/vercel/ai/issues/26921</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
 </item>
 <item>
 <title>$30 · langchain-ai/langgraph · [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed</title>
@@ -178,6 +227,27 @@
 <guid isPermaLink="true">https://github.com/hummingbot/hummingbot/issues/8693</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$30 · agno-agi/agno · [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed</title>
+<link>https://github.com/agno-agi/agno/issues/12725</link>
+<guid isPermaLink="true">https://github.com/agno-agi/agno/issues/12725</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$25 · supabase/supabase · [Bounty Proposal][Docs] Spanish (es) DEVELOPERS guide (DEVELOPERS.es.md), $25 USDC fixed</title>
+<link>https://github.com/supabase/supabase/issues/56078</link>
+<guid isPermaLink="true">https://github.com/supabase/supabase/issues/56078</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$25 · documenso/documenso · [Bounty Proposal][Docs] Spanish (es) README (README.es.md), $25 USDC fixed</title>
+<link>https://github.com/documenso/documenso/issues/3743</link>
+<guid isPermaLink="true">https://github.com/documenso/documenso/issues/3743</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
 </item>
 <item>
 <title>$25 · documenso/documenso · [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $25 USDC fixed</title>
@@ -264,6 +334,13 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
+<title>$150 · lastmile-ai/mcp-agent · [Writer/Bounty Proposal $150] Beginner tutorial + video: your first MCP agent in 20 minutes (Python)</title>
+<link>https://github.com/lastmile-ai/mcp-agent/issues/880</link>
+<guid isPermaLink="true">https://github.com/lastmile-ai/mcp-agent/issues/880</guid>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
 <title>$75 · CapSoftware/Cap · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide — US$75</title>
 <link>https://github.com/CapSoftware/Cap/issues/6504</link>
 <guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6504</guid>
@@ -276,82 +353,5 @@
 <guid isPermaLink="true">https://github.com/sendaifun/solana-agent-kit/issues/683</guid>
 <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · BankrBot/skills · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) getting-started guide for Bankr Skills — $50 USDC</title>
-<link>https://github.com/BankrBot/skills/issues/966</link>
-<guid isPermaLink="true">https://github.com/BankrBot/skills/issues/966</guid>
-<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · JavaScript</description>
-</item>
-<item>
-<title>$100 · langflow-ai/langflow · [Bounty Proposal][i18n] Vietnamese (vi) language pack — $100</title>
-<link>https://github.com/langflow-ai/langflow/issues/17306</link>
-<guid isPermaLink="true">https://github.com/langflow-ai/langflow/issues/17306</guid>
-<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Original zh-CN guide: log redaction &amp; reproducible issue reports — $100 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1758</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1758</guid>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$21,000 · getdozer/dozer · Create an Introductory Video for Dozer</title>
-<link>https://github.com/getdozer/dozer/issues/1631</link>
-<guid isPermaLink="true">https://github.com/getdozer/dozer/issues/1631</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>algora · 3 tries · Rust</description>
-</item>
-<item>
-<title>$1,000 · Superteam Vietnam · Build Station: Winter Challenge | Race Updates</title>
-<link>https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</link>
-<guid isPermaLink="true">https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<description>superteam · 0 tries · </description>
-</item>
-<item>
-<title>$75 · ubiquity-os-marketplace/text-vector-embeddings · Formal Deduplication</title>
-<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<description>devpool · 4 tries · TypeScript</description>
-</item>
-<item>
-<title>$300 · OrcaSlicer/OrcaSlicer · Global non-interference travel option [$300 Bounty]</title>
-<link>https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</link>
-<guid isPermaLink="true">https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · C++</description>
-</item>
-<item>
-<title>$75 · ubiquity/stake.ubq.fi · Dismiss reverted-receipt toasts when the status clears</title>
-<link>https://github.com/ubiquity/stake.ubq.fi/issues/44</link>
-<guid isPermaLink="true">https://github.com/ubiquity/stake.ubq.fi/issues/44</guid>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 5 tries · TypeScript</description>
-</item>
-<item>
-<title>$5,000 · MultiHopper · MultiHopper Build &amp; Route Challenge | Up to $50,000 + Revenue Share</title>
-<link>https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/</link>
-<guid isPermaLink="true">https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1/</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>superteam · 0 tries · </description>
-</item>
-<item>
-<title>$2,400 · ubiquity/ubiquity-dollar · Add `UUSD` and `UBQ` tokens to popular services</title>
-<link>https://github.com/ubiquity/ubiquity-dollar/issues/984</link>
-<guid isPermaLink="true">https://github.com/ubiquity/ubiquity-dollar/issues/984</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>devpool · 0 tries · Solidity</description>
-</item>
-<item>
-<title>$2,340 · microg/GmsCore · [BOUNTY] WearOS Support [$2340]</title>
-<link>https://github.com/microg/GmsCore/issues/2843</link>
-<guid isPermaLink="true">https://github.com/microg/GmsCore/issues/2843</guid>
-<pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · Java</description>
 </item>
 </channel></rss>

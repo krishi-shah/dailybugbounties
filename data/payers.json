@@ -45,7 +45,7 @@
 "last_seen": "2026-12-30"
 },
 "calcom/cal.diy": {
-"algora_rewarded": 8,
+"algora_rewarded": 9,
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
@@ -67,6 +67,11 @@
 "chuckhend/pg_vectorize": {
 "algora_rewarded": 1,
 "first_seen": "2026-11-12",
+"last_seen": "2026-12-30"
+},
+"claperco/claper": {
+"algora_rewarded": 1,
+"first_seen": "2026-12-30",
 "last_seen": "2026-12-30"
 },
 "coder/registry": {
@@ -145,7 +150,7 @@
 "last_seen": "2026-12-30"
 },
 "golemcloud/golem": {
-"algora_rewarded": 5,
+"algora_rewarded": 6,
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
@@ -195,7 +200,7 @@
 "last_seen": "2026-12-30"
 },
 "mudlet/mudlet": {
-"algora_rewarded": 7,
+"algora_rewarded": 8,
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
@@ -234,8 +239,13 @@
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
+"pilab-indonesia/pilab": {
+"algora_rewarded": 1,
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30"
+},
 "pilab-indonesia/rpi-monitoring": {
-"algora_rewarded": 12,
+"algora_rewarded": 13,
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
@@ -289,6 +299,11 @@
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
+"pwnosec/jirapwn": {
+"algora_rewarded": 1,
+"first_seen": "2026-12-30",
+"last_seen": "2026-12-30"
+},
 "qdrant/qdrant": {
 "algora_rewarded": 9,
 "first_seen": "2026-11-12",
@@ -310,7 +325,7 @@
 "last_seen": "2026-12-30"
 },
 "screenpipe/screenpipe": {
-"algora_rewarded": 18,
+"algora_rewarded": 19,
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },
@@ -437,6 +452,11 @@
 "tscircuit/jscad-electronics": {
 "algora_rewarded": 12,
 "first_seen": "2026-11-12",
+"last_seen": "2026-12-30"
+},
+"tscircuit/jscad-fiber": {
+"algora_rewarded": 1,
+"first_seen": "2026-12-30",
 "last_seen": "2026-12-30"
 },
 "tscircuit/jscad-to-gltf": {
@@ -750,7 +770,7 @@
 "paid_label": 7
 },
 "vandivier/ladderly-3": {
-"algora_rewarded": 1,
+"algora_rewarded": 2,
 "first_seen": "2026-11-12",
 "last_seen": "2026-12-30"
 },

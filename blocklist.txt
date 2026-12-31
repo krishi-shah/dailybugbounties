@@ -10,3 +10,5 @@ UnsafeLabs/Bounty-Hunters
 ClankerNation/OpenAgents
 # Paid in a crypto token (RTC), not cash
 Scottcjn/rustchain-bounties
+# Accepted bounties unpaid past the repo's own payout date, 0 payouts in its public ledger as of 2026-12-31
+Solizardking/Crust

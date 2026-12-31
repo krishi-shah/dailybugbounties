@@ -3,7 +3,112 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Wed, 30 Dec 2026 22:48:50 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 13:14:02 +0000</lastBuildDate>
+<item>
+<title>$100 · gulpjs/gulp · [Docs bounty request $100] Indonesian (id) README (README.id.md)</title>
+<link>https://github.com/gulpjs/gulp/issues/2855</link>
+<guid isPermaLink="true">https://github.com/gulpjs/gulp/issues/2855</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · JavaScript</description>
+</item>
+<item>
+<title>$100 · qdrant/qdrant-js · [Bounty Proposal] Node.js hybrid search example (dense + BM25, RRF) — US$100</title>
+<link>https://github.com/qdrant/qdrant-js/issues/195</link>
+<guid isPermaLink="true">https://github.com/qdrant/qdrant-js/issues/195</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: extract web tables to tidy CSV/JSON with type inference and offline tests</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6849</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6849</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: idempotent webhook receiver for crawl/batch scrape with terminal-status verification (examples/webhook_receiver_python)</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6840</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6840</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$75 · calcom/cal.diy · [Bounty Proposal][Docs] Indonesian (id) README (README.id.md) — US$75</title>
+<link>https://github.com/calcom/cal.diy/issues/30845</link>
+<guid isPermaLink="true">https://github.com/calcom/cal.diy/issues/30845</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$75 · CapSoftware/Cap · [Bounty Proposal][Docs] Indonesian (id) CONTRIBUTING guide (CONTRIBUTING.id.md) — US$75</title>
+<link>https://github.com/CapSoftware/Cap/issues/6688</link>
+<guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6688</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Rust</description>
+</item>
+<item>
+<title>$75 · scalar/scalar · [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$75</title>
+<link>https://github.com/scalar/scalar/issues/11682</link>
+<guid isPermaLink="true">https://github.com/scalar/scalar/issues/11682</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$75 · typeorm/typeorm · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) contributing guide (CONTRIBUTING.zh-CN.md) — US$75</title>
+<link>https://github.com/typeorm/typeorm/issues/13263</link>
+<guid isPermaLink="true">https://github.com/typeorm/typeorm/issues/13263</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$50 · Mudlet/Mudlet · [Bounty Proposal] Lua API docs-example checker (extract + headless stub run) — US$50</title>
+<link>https://github.com/Mudlet/Mudlet/issues/13511</link>
+<guid isPermaLink="true">https://github.com/Mudlet/Mudlet/issues/13511</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · C++</description>
+</item>
+<item>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Hebrew (he) MIGRATION_GUIDE (docs/MIGRATION_GUIDE.he.md) — US$50 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1895</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1895</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Hebrew (he) README (docs/i18n/he/README.md) — US$50 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1894</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1894</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$50 · Solizardking/Crust · [Bounty Proposal][Docs] Spanish (es) language reference: docs/language.es.md — $50 USDC</title>
+<link>https://github.com/Solizardking/Crust/issues/1364</link>
+<guid isPermaLink="true">https://github.com/Solizardking/Crust/issues/1364</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$50 · CapSoftware/Cap · [Bounty Proposal][Docs] Persian (fa) CONTRIBUTING guide (CONTRIBUTING.fa.md) — $50 USDC</title>
+<link>https://github.com/CapSoftware/Cap/issues/6665</link>
+<guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6665</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Rust</description>
+</item>
+<item>
+<title>$50 · browser-use/browser-use · [Bounty Proposal][Docs] Persian (fa) README translation (README.fa.md) — $50 USDC</title>
+<link>https://github.com/browser-use/browser-use/issues/6907</link>
+<guid isPermaLink="true">https://github.com/browser-use/browser-use/issues/6907</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$10 · outline/outline · [Bounty Proposal][Docs] Persian (fa) README introduction and setup section — $10 USDC</title>
+<link>https://github.com/outline/outline/issues/15304</link>
+<guid isPermaLink="true">https://github.com/outline/outline/issues/15304</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
 <item>
 <title>$2,500 · Spectral-Finance/lux · YouTube Content Creation Pipeline $2,500</title>
 <link>https://github.com/Spectral-Finance/lux/issues/71</link>
@@ -26,13 +131,6 @@
 <description>labeled · 2 tries · Elixir</description>
 </item>
 <item>
-<title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Azure DevOps base integration with Create Work Item action and Work Item Updated trigger — US$200</title>
-<link>https://github.com/superplanehq/superplane/issues/10499</link>
-<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10499</guid>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
 <title>$200 · NoFxAiOS/nofx · [Bounty Proposal] Afrikaans (af) translation of the README and contributor guide — US$200</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1883</link>
 <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1883</guid>
@@ -47,39 +145,11 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] Traditional Chinese (zh-TW) Claw402 + X402 payment guides — $100 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1881</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1881</guid>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples)</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6817</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6817</guid>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
 <title>$100 · firecrawl/firecrawl · [Bounty proposal: $100 USD] Python example: llms.txt consistency checker using Firecrawl Map</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6798</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6798</guid>
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$75 · CapSoftware/Cap · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) self-hosting deployment guide — US$75</title>
-<link>https://github.com/CapSoftware/Cap/issues/6655</link>
-<guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6655</guid>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Rust</description>
-</item>
-<item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Russian (ru) Architecture guide (docs/architecture/README.ru.md) — US$50 proposal</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1887</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1887</guid>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$50 · CapSoftware/Cap · [Bounty Proposal] Traditional Chinese (zh-TW) translation — $50</title>
@@ -103,32 +173,11 @@
 <description>title · 0 tries · Go</description>
 </item>
 <item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: changelog watcher — scrape a releases page, diff vs snapshot, emit a Markdown digest</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6780</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6780</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
 <title>$100 · NoFxAiOS/nofx · [BOUNTY][Docs] French (fr) README + FAQ (docs/i18n/fr/README.md, docs/guides/faq.fr.md) — US$100 proposal</title>
 <link>https://github.com/NoFxAiOS/nofx/issues/1849</link>
 <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1849</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$50 · obsidianmd/obsidian-skills · [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50 USDC</title>
-<link>https://github.com/obsidianmd/obsidian-skills/issues/185</link>
-<guid isPermaLink="true">https://github.com/obsidianmd/obsidian-skills/issues/185</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Shell</description>
-</item>
-<item>
-<title>$50 · CapSoftware/Cap · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLI README (apps/cli/README.zh-CN.md) — US$50</title>
-<link>https://github.com/CapSoftware/Cap/issues/6570</link>
-<guid isPermaLink="true">https://github.com/CapSoftware/Cap/issues/6570</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Rust</description>
 </item>
 <item>
 <title>$50 · BasedHardware/omi · [Bounty Proposal][Docs] Urdu (ur) CONTRIBUTING guide — US$50</title>
@@ -145,13 +194,6 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$25 · documenso/documenso · [Bounty Proposal][Docs] Spanish (es) README (README.es.md), $25 USDC fixed</title>
-<link>https://github.com/documenso/documenso/issues/3743</link>
-<guid isPermaLink="true">https://github.com/documenso/documenso/issues/3743</guid>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
 <title>$25 · sybil-solutions/local-ai-registry · [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC fixed</title>
 <link>https://github.com/sybil-solutions/local-ai-registry/issues/815</link>
 <guid isPermaLink="true">https://github.com/sybil-solutions/local-ai-registry/issues/815</guid>
@@ -159,9 +201,16 @@
 <description>title · 0 tries · Python</description>
 </item>
 <item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] TypeScript example: turn any blog into an RSS feed with map + scrape</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6758</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6758</guid>
+<title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Zulip base integration with Send Message action and Message Received trigger — US$200</title>
+<link>https://github.com/superplanehq/superplane/issues/10442</link>
+<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10442</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: competitor price tracker with structured extraction, CSV history, and drop alerts</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6757</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6757</guid>
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -206,13 +255,6 @@
 <guid isPermaLink="true">https://github.com/browser-use/browser-use/issues/6858</guid>
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$20 · documenso/documenso · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUTING.zh-CN.md) — $20 USDC fixed</title>
-<link>https://github.com/documenso/documenso/issues/3731</link>
-<guid isPermaLink="true">https://github.com/documenso/documenso/issues/3731</guid>
-<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
 </item>
 <item>
 <title>$20 · kyegomez/zeta · [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $20 USDC fixed</title>
@@ -311,47 +353,5 @@
 <guid isPermaLink="true">https://github.com/commaai/opendbc/issues/2017</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Python</description>
-</item>
-<item>
-<title>$2,000 · Spectral-Finance/lux · YouTube Analytics and Growth Engine $2,000</title>
-<link>https://github.com/Spectral-Finance/lux/issues/72</link>
-<guid isPermaLink="true">https://github.com/Spectral-Finance/lux/issues/72</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled · 1 tries · Elixir</description>
-</item>
-<item>
-<title>$21,000 · getdozer/dozer · Create an Introductory Video for Dozer</title>
-<link>https://github.com/getdozer/dozer/issues/1631</link>
-<guid isPermaLink="true">https://github.com/getdozer/dozer/issues/1631</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>algora · 3 tries · Rust</description>
-</item>
-<item>
-<title>$1,000 · Superteam Vietnam · Build Station: Winter Challenge | Race Updates</title>
-<link>https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</link>
-<guid isPermaLink="true">https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates/</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<description>superteam · 0 tries · </description>
-</item>
-<item>
-<title>$75 · ubiquity-os-marketplace/text-vector-embeddings · Formal Deduplication</title>
-<link>https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74</link>
-<guid isPermaLink="true">https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<description>devpool · 4 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · SPLURT-Station/S.P.L.U.R.T-tg · [BOUNTY] Genital size completion/respriting $100+</title>
-<link>https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</link>
-<guid isPermaLink="true">https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<description>labeled, title · 0 tries · DM</description>
-</item>
-<item>
-<title>$300 · OrcaSlicer/OrcaSlicer · Global non-interference travel option [$300 Bounty]</title>
-<link>https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</link>
-<guid isPermaLink="true">https://github.com/OrcaSlicer/OrcaSlicer/issues/17866</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · C++</description>
 </item>
 </channel></rss>

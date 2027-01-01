@@ -3,7 +3,49 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Fri, 01 Jan 2027 13:45:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:48:18 +0000</lastBuildDate>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100][Docs] Self-hosted security hardening checklist</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6920</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6920</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · jhipster/generator-jhipster · [Bounty Proposal $100] Arabic (ar) translation of CODE_OF_CONDUCT.md</title>
+<link>https://github.com/jhipster/generator-jhipster/issues/37384</link>
+<guid isPermaLink="true">https://github.com/jhipster/generator-jhipster/issues/37384</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · jhipster/generator-jhipster · [Bounty Proposal][Docs] Arabic (ar) BLUEPRINTS guide — $100</title>
+<link>https://github.com/jhipster/generator-jhipster/issues/37383</link>
+<guid isPermaLink="true">https://github.com/jhipster/generator-jhipster/issues/37383</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · jhipster/generator-jhipster · [Bounty Proposal][Docs] Arabic (ar) README — $100</title>
+<link>https://github.com/jhipster/generator-jhipster/issues/37382</link>
+<guid isPermaLink="true">https://github.com/jhipster/generator-jhipster/issues/37382</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · urllib3/urllib3 · [Bounty Proposal][Docs] Arabic (ar) contributing guide — $100</title>
+<link>https://github.com/urllib3/urllib3/issues/5557</link>
+<guid isPermaLink="true">https://github.com/urllib3/urllib3/issues/5557</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Python</description>
+</item>
+<item>
+<title>$100 · jhipster/generator-jhipster · [Bounty Proposal][Docs] Arabic (ar) CONTRIBUTING guide — $100</title>
+<link>https://github.com/jhipster/generator-jhipster/issues/37381</link>
+<guid isPermaLink="true">https://github.com/jhipster/generator-jhipster/issues/37381</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
 <item>
 <title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: crawl a site into an SEO audit report (titles, descriptions, headings, broken links)</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6903</link>
@@ -19,9 +61,9 @@
 <description>title · 0 tries · TypeScript</description>
 </item>
 <item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: shop site to WhatsApp-ready product catalog (CSV + promo messages)</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6889</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6889</guid>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Kotlin / Android (Jetpack Compose) example: URL-to-Markdown reader &amp; structured extractor</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6847</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6847</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -33,9 +75,9 @@
 <description>title · 0 tries · Go</description>
 </item>
 <item>
-<title>$50 · NoFxAiOS/nofx · [BOUNTY Proposal] Fix false &quot;Copied&quot; success in copyWithToast fallback when execCommand is rejected (web/src/lib/clipboard.ts) — $50</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1717</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1717</guid>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY][Docs] Hebrew (he) agent memory and planning (docs/architecture/AGENT_MEMORY_AND_PLANNING.he.md) — US$50 proposal</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1913</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1913</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
 </item>
@@ -54,13 +96,6 @@
 <description>title · 0 tries · Python</description>
 </item>
 <item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: extract web tables to tidy CSV/JSON with type inference and offline tests</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6849</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6849</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
 <title>$75 · Skyvern-AI/skyvern · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75</title>
 <link>https://github.com/Skyvern-AI/skyvern/issues/10524</link>
 <guid isPermaLink="true">https://github.com/Skyvern-AI/skyvern/issues/10524</guid>
@@ -71,13 +106,6 @@
 <title>$75 · pmndrs/react-three-fiber · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75</title>
 <link>https://github.com/pmndrs/react-three-fiber/issues/4115</link>
 <guid isPermaLink="true">https://github.com/pmndrs/react-three-fiber/issues/4115</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$75 · motiondivision/motion · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75</title>
-<link>https://github.com/motiondivision/motion/issues/4223</link>
-<guid isPermaLink="true">https://github.com/motiondivision/motion/issues/4223</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -101,13 +129,6 @@
 <guid isPermaLink="true">https://github.com/bitpay/wallet/issues/12203</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$75 · spesmilo/electrum · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75</title>
-<link>https://github.com/spesmilo/electrum/issues/11446</link>
-<guid isPermaLink="true">https://github.com/spesmilo/electrum/issues/11446</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
 </item>
 <item>
 <title>$75 · Skyvern-AI/skyvern · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — 75 USDC (Skyvern-AI/skyvern)</title>
@@ -150,13 +171,6 @@
 <guid isPermaLink="true">https://github.com/chartdb/chartdb/issues/1202</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · keephq/keep · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50</title>
-<link>https://github.com/keephq/keep/issues/7098</link>
-<guid isPermaLink="true">https://github.com/keephq/keep/issues/7098</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
 </item>
 <item>
 <title>$50 · teamhanko/hanko · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50</title>
@@ -204,13 +218,6 @@
 <title>$50 · ton-connect/sdk · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50</title>
 <link>https://github.com/ton-connect/sdk/issues/653</link>
 <guid isPermaLink="true">https://github.com/ton-connect/sdk/issues/653</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$50 · exa-labs/exa-mcp-server · [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — 50 USDC (exa-labs/exa-mcp-server)</title>
-<link>https://github.com/exa-labs/exa-mcp-server/issues/517</link>
-<guid isPermaLink="true">https://github.com/exa-labs/exa-mcp-server/issues/517</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -346,12 +353,5 @@
 <guid isPermaLink="true">https://github.com/supabase/supabase/issues/56078</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$200 · superplanehq/superplane · [Integration request + bounty proposal] Zulip base integration with Send Message action and Message Received trigger — US$200</title>
-<link>https://github.com/superplanehq/superplane/issues/10442</link>
-<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10442</guid>
-<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
 </item>
 </channel></rss>

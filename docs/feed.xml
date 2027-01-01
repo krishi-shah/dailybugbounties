@@ -3,18 +3,46 @@
 <title>dailybugbounties: paid open source issues</title>
 <link>https://github.com/krishi-shah/dailybugbounties</link>
 <description>New open source bounties from Algora, IssueHunt, Opire and GitHub, daily.</description>
-<lastBuildDate>Thu, 31 Dec 2026 22:43:11 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:45:25 +0000</lastBuildDate>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: crawl a site into an SEO audit report (titles, descriptions, headings, broken links)</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6903</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6903</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [BOUNTY][Docs] Italian (it) README (README.it.md) — US$100 proposal</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6897</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6897</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: shop site to WhatsApp-ready product catalog (CSV + promo messages)</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6889</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6889</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · TypeScript</description>
+</item>
+<item>
+<title>$90 · superplanehq/superplane · [Bounty Proposal] ntfy integration - $90</title>
+<link>https://github.com/superplanehq/superplane/issues/10522</link>
+<guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10522</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
+<item>
+<title>$50 · NoFxAiOS/nofx · [BOUNTY Proposal] Fix false &quot;Copied&quot; success in copyWithToast fallback when execCommand is rejected (web/src/lib/clipboard.ts) — $50</title>
+<link>https://github.com/NoFxAiOS/nofx/issues/1717</link>
+<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1717</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>title · 0 tries · Go</description>
+</item>
 <item>
 <title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: docs-site crawler to searchable offline knowledge base (SQLite FTS5)</title>
 <link>https://github.com/firecrawl/firecrawl/issues/6882</link>
 <guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6882</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: turn public API docs into an endpoint inventory (CSV and JSON)</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6878</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6878</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
 </item>
@@ -26,32 +54,11 @@
 <description>title · 0 tries · Python</description>
 </item>
 <item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal][Docs] Indonesian (id) JSON-LD example translation — $100</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6872</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6872</guid>
+<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: extract web tables to tidy CSV/JSON with type inference and offline tests</title>
+<link>https://github.com/firecrawl/firecrawl/issues/6849</link>
+<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6849</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal][Docs] Indonesian (id) Sitemap audit example translation — $100</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6871</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6871</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · firecrawl/firecrawl · [Bounty Proposal $100] Python example: price-list row-level diff — scrape a pricing page, diff rows vs snapshot, emit only changed rows as CSV + report</title>
-<link>https://github.com/firecrawl/firecrawl/issues/6869</link>
-<guid isPermaLink="true">https://github.com/firecrawl/firecrawl/issues/6869</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · TypeScript</description>
-</item>
-<item>
-<title>$100 · NoFxAiOS/nofx · [Bounty Proposal][Docs] Indonesian (id) Claw402 + X402 payment guides — US$100</title>
-<link>https://github.com/NoFxAiOS/nofx/issues/1847</link>
-<guid isPermaLink="true">https://github.com/NoFxAiOS/nofx/issues/1847</guid>
-<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Go</description>
 </item>
 <item>
 <title>$75 · Skyvern-AI/skyvern · [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75</title>
@@ -346,12 +353,5 @@
 <guid isPermaLink="true">https://github.com/superplanehq/superplane/issues/10442</guid>
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <description>title · 0 tries · Go</description>
-</item>
-<item>
-<title>$150 · lastmile-ai/mcp-agent · [Writer/Bounty Proposal $150] Beginner tutorial + video: your first MCP agent in 20 minutes (Python)</title>
-<link>https://github.com/lastmile-ai/mcp-agent/issues/880</link>
-<guid isPermaLink="true">https://github.com/lastmile-ai/mcp-agent/issues/880</guid>
-<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-<description>title · 0 tries · Python</description>
 </item>
 </channel></rss>
